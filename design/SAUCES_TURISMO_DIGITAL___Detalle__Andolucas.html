@@ -1,0 +1,503 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andolucas — SAUCES TURISMO DIGITAL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2fd4d256fd07d059===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'olive-brand': '#4A6345',
+        'terracotta-brand': '#B85D3B',
+        'river-brand': '#3B6E75',
+        'light-primary': '#334B2F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A6345',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#994626',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1A00',
+        'light-tertiary': '#144C53',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B7ECF3',
+        'light-on-tertiary-container': '#00363C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE1',
+        'light-surface-container-high': '#EFE7DB',
+        'light-surface-container-highest': '#E9E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#DFE4D9',
+        'light-on-surface-variant': '#434840',
+        'light-outline': '#747970',
+        'light-outline-variant': '#C3C8BE',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#B2CEAA',
+        'dark-primary': '#B2CEAA',
+        'dark-on-primary': '#1F361C',
+        'dark-primary-container': '#4A6345',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB59B',
+        'dark-on-secondary': '#5C1A00',
+        'dark-secondary-container': '#7E3113',
+        'dark-on-secondary-container': '#FFEDE8',
+        'dark-tertiary': '#9CCFD7',
+        'dark-on-tertiary': '#00363C',
+        'dark-tertiary-container': '#30646B',
+        'dark-on-tertiary-container': '#CDF8FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#16130C',
+        'dark-on-background': '#E9E2D5',
+        'dark-surface': '#16130C',
+        'dark-surface-dim': '#16130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A22',
+        'dark-surface-container-highest': '#38342C',
+        'dark-on-surface': '#E9E2D5',
+        'dark-surface-variant': '#434840',
+        'dark-on-surface-variant': '#C3C8BE',
+        'dark-outline': '#8D9289',
+        'dark-outline-variant': '#434840',
+        'dark-inverse-surface': '#E9E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#4C6547',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- ENCABEZADO CONTEXTUAL -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-3 flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <a href="../portal-inicio/PortalInicio.html" aria-label="Volver al inicio" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+          <div class="flex flex-col min-w-0">
+            <span class="font-label text-label-sm text-light-secondary leading-tight" data-design-text-token="label-sm">Atractivo turístico</span>
+            <h1 class="font-headline text-title-md text-light-on-surface truncate leading-tight" data-design-text-token="title-md">Andolucas</h1>
+          </div>
+        </div>
+
+        <button id="share-place-btn" type="button" onclick="sharePlace()" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-primary hover:bg-light-surface-container active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-all duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">share</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Compartir</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Aviso de enlace copiado (oculto por defecto) -->
+    <div id="share-toast" hidden role="status" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-3 rounded-md bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg shadow-md flex items-center gap-2">
+      <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">check_circle</span>
+      <span>Enlace de Andolucas listo para compartir</span>
+    </div>
+
+    <main class="flex-1">
+
+      <!-- FOTOGRAFÍA PANORÁMICA + TÍTULO Y ESTADO -->
+      <section class="relative bg-light-inverse-surface">
+        <div class="relative min-h-[280px] sm:min-h-[360px] flex items-end">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_2sYF7oF5zNdzdHFjtjDfGj3rzlzTuKetyYWrbLN6C3QRKF5JbWtwLBdwKG-JlMOnKnPFtW88ul1rut9jLmkCT7qglJsncrqDpLymzgd4d4M6cwFqRYymSjKZIN-99RCq6y4MwdS7ypTJbLd5PJa4cNkZkZu938qY2Jnxp8Cbngbdd63_LIXe-kImze7p8LuNT5jETlI4E55xi_1lvZd7AvC9DXgxWL27Nwv_m6rrNcp_" alt="Vista panorámica de la Quebrada y Balneario de Andolucas, San Blas de los Sauces" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="38536e3e2cccdbba===../../images/andolucas.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-light-inverse-surface via-light-inverse-surface/55 to-transparent"></div>
+          <div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-md lg:px-gutter-xl py-gutter-lg">
+            <span class="font-label text-label-sm text-light-inverse-primary uppercase tracking-wider block mb-1" data-design-text-token="label-sm">Quebrada y Balneario Natural</span>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">
+              Andolucas
+            </h2>
+          </div>
+        </div>
+      </section>
+
+      <!-- ESTADO MUNICIPAL Y DESCRIPCIÓN TURÍSTICA -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-lg">
+        <!-- Etiqueta de estado con aviso de actualización municipal -->
+        <div class="bg-light-surface-container-low rounded-lg border border-light-outline-variant p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-surface-variant text-light-primary shrink-0">
+              <span class="w-2 h-2 rounded-full bg-light-primary" aria-hidden="true"></span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Estado: Habilitado</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+              San Blas de los Sauces · La Rioja
+            </span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant flex items-center gap-1.5" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-[18px] text-light-secondary shrink-0" aria-hidden="true">edit_note</span>
+            <span>Estado sujeto a actualización de la Municipalidad.</span>
+          </p>
+        </div>
+
+        <!-- Descripción turística -->
+        <div class="flex flex-col gap-gutter-sm max-w-prose">
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Sobre este lugar</h3>
+          <p class="font-body text-body-lg text-light-on-surface text-pretty" data-design-text-token="body-lg">
+            La Quebrada de Andolucas es uno de los rincones más elegidos de San Blas de los Sauces para disfrutar del agua serrana y la sombra natural de sauces criollos. Rodeado de paredones rojizos y vegetación autóctona, ofrece un ambiente tranquilo para pasar el día en familia, caminar por la ribera y contemplar el paisaje riojano.
+          </p>
+        </div>
+      </section>
+
+      <!-- GALERÍA DE FOTOGRAFÍAS -->
+      <section class="bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Galería de fotografías</h3>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">4 imágenes</span>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-sm md:gap-gutter-md">
+            <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_2sYF7oF5zNdzdHFjtjDfGj3rzlzTuKetyYWrbLN6C3QRKF5JbWtwLBdwKG-JlMOnKnPFtW88ul1rut9jLmkCT7qglJsncrqDpLymzgd4d4M6cwFqRYymSjKZIN-99RCq6y4MwdS7ypTJbLd5PJa4cNkZkZu938qY2Jnxp8Cbngbdd63_LIXe-kImze7p8LuNT5jETlI4E55xi_1lvZd7AvC9DXgxWL27Nwv_m6rrNcp_" alt="Arroyo y paredones de Andolucas" class="w-full h-full object-cover" data-stitch-original-src="38536e3e2cccdbba===../../images/andolucas.jpg">
+            </figure>
+            <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYOz8xcKi0oMSoqNCVD4LaV4IdfSiVQYNhWehRG-zXqMkYRmV74fj5kWxIpAl0HV6BZSYheubHV6hShOvJBxwGrcy125sZlVVyuGxx3XbYNNVUz9G29gUyBjX6OTPnak8bqwj2Vl46jSCu4HxHo4qvp7pCZ4y_f74Vk4iRHn-UTv4aSYrVpvCpe8E0sgg_JdWfpe776mhNRhQ4_poIp_YJeLoGkAeowBNircP6-Zu5vzoqPhzgvHl0PFxmbJgc" alt="Zona de mesas bajo sauces en Andolucas" class="w-full h-full object-cover" data-stitch-original-src="ed996c276892786f===../../images/andolucas_galeria_1.jpg">
+            </figure>
+            <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZLENjCuqi2MGyQXnMWnpbK-G8KQTmwD9RtQr2T1U69LCe83E1uJD4kXiQL7QXV3qjYrtwbp3cTFme6VQ6jOOI70kmDeyY0loAgrOWZ9v9d63iW6DA0NFA5hQoQcq7mLR1drb0esp4pLKgq_JkHT39ikT6Yzq7xiaBlyutDWoB9T0AaHGFRABnLvRx1jJZzDs_VzLW-E0VAPZ4o1CaRJmFmwstpF3dLlH1WcVqK0fzK0oEpRacRsWVP_tZWDfY" alt="Sendero junto al arroyo entre rocas terracota" class="w-full h-full object-cover" data-stitch-original-src="e19d84f043f459fd===../../images/andolucas_galeria_2.jpg">
+            </figure>
+            <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrChRbelsqDyGSfzWSlp5SwMLIBjxdJFVK3CyAZQ_dOnd7hNtUiB1OiYyNiNKrOHNjRXphKqM6Z_PT2XCduzlfK9EzU6zV7DlqgI0WA7TpOIxp4AVz9xzFJxkii83wJm-ujarvkgN1cCxMspLMUSe4paXvhDseqHynQazO6up-yXi0Kbj_meyhYlr09DYWMT_7ZPCFjyY7hhnryIGHQdAvP_c56fNc_cVaYTrqLlLFRIGcmU4vZIawgoEPOXcbgW" alt="Atardecer en la Quebrada de Andolucas" class="w-full h-full object-cover" data-stitch-original-src="f1ae8d1bf493be71===../../images/andolucas_galeria_3.jpg">
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- HORARIOS, TARIFAS Y ACCESIBILIDAD -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+          <!-- Horarios -->
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex items-start gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-surface-variant text-light-primary shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">schedule</span>
+            </span>
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Horarios de visita</span>
+              <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Consultar información actualizada</p>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sujeto a temporada y clima local.</span>
+            </div>
+          </div>
+
+          <!-- Tarifas -->
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex items-start gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-secondary-container text-light-on-secondary-container shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">payments</span>
+            </span>
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Tarifas de ingreso</span>
+              <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Consultar información actualizada</p>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Confirmar en oficina de Turismo Municipal.</span>
+            </div>
+          </div>
+
+          <!-- Accesibilidad -->
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex items-start gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-tertiary-container text-light-on-tertiary-container shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">accessible</span>
+            </span>
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Accesibilidad</span>
+              <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Pendiente de confirmación</p>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Se publicará el detalle oficial una vez confirmado por el municipio.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICIOS E INSTALACIONES -->
+      <section class="bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+          <!-- Servicios disponibles -->
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Servicios disponibles</h3>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Demostrativo</span>
+            </div>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <li class="flex items-center gap-2.5 p-2.5 rounded-md bg-light-surface-container-low font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">local_parking</span>
+                <span>Estacionamiento</span>
+              </li>
+              <li class="flex items-center gap-2.5 p-2.5 rounded-md bg-light-surface-container-low font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">wc</span>
+                <span>Sanitarios públicos</span>
+              </li>
+              <li class="flex items-center gap-2.5 p-2.5 rounded-md bg-light-surface-container-low font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">outdoor_grill</span>
+                <span>Asadores y fogones</span>
+              </li>
+              <li class="flex items-center gap-2.5 p-2.5 rounded-md bg-light-surface-container-low font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">storefront</span>
+                <span>Proveeduría cercana</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Información sobre instalaciones -->
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Instalaciones del predio</h3>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Demostrativo</span>
+            </div>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="flex items-start gap-2.5 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary shrink-0 mt-0.5" aria-hidden="true">park</span>
+                <span>Sectores de descanso con mesas y bancos bajo arboleda de sauces.</span>
+              </li>
+              <li class="flex items-start gap-2.5 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary shrink-0 mt-0.5" aria-hidden="true">hiking</span>
+                <span>Senderos peatonales señalizados junto al cauce del arroyo.</span>
+              </li>
+              <li class="flex items-start gap-2.5 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary shrink-0 mt-0.5" aria-hidden="true">delete_outline</span>
+                <span>Puntos limpios para separación y retiro de residuos.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- UBICACIÓN EN EL MAPA E INDICACIONES PARA LLEGAR -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Ubicación y cómo llegar</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Acceso desde la Ruta Nacional 40 hacia la Quebrada de Andolucas.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Mapa -->
+          <div class="lg:col-span-6 bg-light-surface-container rounded-lg border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">location_on</span>
+                Andolucas · San Blas de los Sauces
+              </span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">28°28&#39;S 67°08&#39;O</span>
+            </div>
+
+            <div class="relative rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden min-h-[210px]">
+              <svg viewBox="0 0 600 260" class="w-full h-full block" aria-hidden="true">
+                <rect width="600" height="260" fill="#FAF3E6"></rect>
+                <path d="M0 60 L120 20 L250 55 L390 15 L520 50 L600 30 L600 0 L0 0 Z" fill="#EFE7DB"></path>
+                <path d="M30 220 Q 200 170, 340 160 T 570 95" fill="none" stroke="#B7ECF3" stroke-width="10" stroke-linecap="round"></path>
+                <path d="M40 240 Q 220 195, 360 135 T 570 75" fill="none" stroke="#C3C8BE" stroke-width="4" stroke-dasharray="8 6"></path>
+                <path d="M235 170 L285 110" fill="none" stroke="#994626" stroke-width="4" stroke-linecap="round"></path>
+              </svg>
+              <div class="absolute top-[38%] left-[48%] -translate-x-1/2 -translate-y-1/2 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary shadow-sm font-label text-label-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">water</span>
+                <span>Andolucas</span>
+              </div>
+              <div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-md bg-light-surface-container-lowest/95 border border-light-outline-variant font-label text-label-sm text-light-on-surface-variant">
+                Ruta Nacional 40
+              </div>
+            </div>
+          </div>
+
+          <!-- Indicaciones paso a paso -->
+          <div class="lg:col-span-6 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <h4 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Indicaciones para llegar</h4>
+              <ol class="flex flex-col gap-gutter-sm">
+                <li class="flex items-start gap-3">
+                  <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm shrink-0">1</span>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Desde la localidad cabecera de San Blas de los Sauces, tomá la Ruta Nacional 40 en dirección sur.</p>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm shrink-0">2</span>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Recorré aproximadamente 12 km (referencia demostrativa) hasta el desvío señalizado hacia la localidad de Andolucas.</p>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm shrink-0">3</span>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Ingresá por el camino vecinal hasta el área de estacionamiento y descenso peatonal al balneario.</p>
+                </li>
+              </ol>
+            </div>
+
+            <!-- Botones de acción finales -->
+            <div class="flex flex-col sm:flex-row gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <button type="button" onclick="sharePlace()" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-secondary text-light-on-secondary hover:opacity-90 active:scale-[0.98] transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">share</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Compartir lugar</span>
+              </button>
+
+              <a href="../portal-inicio/PortalInicio.html#atractivos" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container active:scale-[0.98] transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">explore</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Ver otros lugares cercanos</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="contacto" class="bg-light-inverse-surface text-light-inverse-on-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl pb-gutter-xl border-b border-light-outline/40">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsiAN3vrEGZbqBHPZhtXMXmx6W-uO8mD1LYEpw3qib7z37zcY5Zx_Kace2RHowdOBXYMJTbVcs3pOV40dU--p2IEy-OZ_53pz3XKNN5bxsK0CHSJfVK2eWuVtrUNmViLyf4A5aoNHO15LQUPzWaeOoXC5N0HJY9cDK_eRiGaFzGERZlyjwXwcrDEOAjU5YOwa9tkFCBwaaRKe47-w_Gn8fzfJXt8epS35MkyC68cNp9BEmdOKLCTEpXrfeV6bQ" alt="Logotipo Sauces Turismo Digital" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="d4db0f86c522afaa===../../images/logo_sauces_turismo.jpg">
+              <div>
+                <p class="font-headline text-title-md text-light-inverse-on-surface" data-design-text-token="title-md">SAUCES TURISMO DIGITAL</p>
+                <p class="font-label text-label-sm text-light-inverse-primary" data-design-text-token="label-sm">Municipalidad de San Blas de los Sauces</p>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-light-inverse-on-surface/80 text-pretty" data-design-text-token="body-md">
+              Dirección de Turismo Municipal · Información oficial para visitantes, prestadores y comunidad del departamento.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-light-inverse-on-surface" data-design-text-token="title-md">Contacto y teléfonos útiles (Demo)</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-light-inverse-on-surface/85">
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md">Av. San Martín s/n, San Blas de los Sauces, La Rioja</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">call</span>
+                <span class="tabular-nums" data-design-text-token="body-md">Informes Turísticos: (0380) 449-0000 (demo)</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">local_hospital</span>
+                <span class="tabular-nums" data-design-text-token="body-md">Emergencias / Hospital: 107 · Policía: 101</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-light-inverse-on-surface" data-design-text-token="title-md">Atención al visitante</h3>
+            <p class="font-body text-body-md text-light-inverse-on-surface/80" data-design-text-token="body-md">
+              Todos los días de 08:00 a 20:00 hs (horario demostrativo).
+            </p>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-light-inverse-on-surface/70">
+          <p class="font-label text-label-sm" data-design-text-token="label-sm">© 2026 SAUCES TURISMO DIGITAL · Municipalidad de San Blas de los Sauces, La Rioja.</p>
+          <p class="font-label text-label-sm" data-design-text-token="label-sm">Contenido demostrativo</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function sharePlace() {
+      var toast = document.getElementById('share-toast');
+      if (navigator.share) {
+        navigator.share({
+          title: 'Andolucas — Sauces Turismo Digital',
+          text: 'Conocé la Quebrada y Balneario de Andolucas en San Blas de los Sauces, La Rioja.',
+          url: window.location.href
+        }).catch(function () {});
+        return;
+      }
+      if (toast) {
+        toast.removeAttribute('hidden');
+        setTimeout(function () {
+          toast.setAttribute('hidden', '');
+        }, 2800);
+      }
+    }
+  </script>
+
+
+</body></html>

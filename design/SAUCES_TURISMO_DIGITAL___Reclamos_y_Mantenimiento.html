@@ -1,0 +1,615 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reclamos y Mantenimiento — SAUCES TURISMO DIGITAL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2fd4d256fd07d059===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'olive-brand': '#4A6345',
+        'terracotta-brand': '#B85D3B',
+        'river-brand': '#3B6E75',
+        'light-primary': '#334B2F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A6345',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#994626',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1A00',
+        'light-tertiary': '#144C53',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B7ECF3',
+        'light-on-tertiary-container': '#00363C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE1',
+        'light-surface-container-high': '#EFE7DB',
+        'light-surface-container-highest': '#E9E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#DFE4D9',
+        'light-on-surface-variant': '#434840',
+        'light-outline': '#747970',
+        'light-outline-variant': '#C3C8BE',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#B2CEAA',
+        'dark-primary': '#B2CEAA',
+        'dark-on-primary': '#1F361C',
+        'dark-primary-container': '#4A6345',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB59B',
+        'dark-on-secondary': '#5C1A00',
+        'dark-secondary-container': '#7E3113',
+        'dark-on-secondary-container': '#FFEDE8',
+        'dark-tertiary': '#9CCFD7',
+        'dark-on-tertiary': '#00363C',
+        'dark-tertiary-container': '#30646B',
+        'dark-on-tertiary-container': '#CDF8FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#16130C',
+        'dark-on-background': '#E9E2D5',
+        'dark-surface': '#16130C',
+        'dark-surface-dim': '#16130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A22',
+        'dark-surface-container-highest': '#38342C',
+        'dark-on-surface': '#E9E2D5',
+        'dark-surface-variant': '#434840',
+        'dark-on-surface-variant': '#C3C8BE',
+        'dark-outline': '#8D9289',
+        'dark-outline-variant': '#434840',
+        'dark-inverse-surface': '#E9E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#4C6547',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+
+    <!-- BARRA LATERAL IZQUIERDA (idéntica al Panel Municipal) -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant flex flex-col justify-between">
+      <div>
+        <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsiAN3vrEGZbqBHPZhtXMXmx6W-uO8mD1LYEpw3qib7z37zcY5Zx_Kace2RHowdOBXYMJTbVcs3pOV40dU--p2IEy-OZ_53pz3XKNN5bxsK0CHSJfVK2eWuVtrUNmViLyf4A5aoNHO15LQUPzWaeOoXC5N0HJY9cDK_eRiGaFzGERZlyjwXwcrDEOAjU5YOwa9tkFCBwaaRKe47-w_Gn8fzfJXt8epS35MkyC68cNp9BEmdOKLCTEpXrfeV6bQ" alt="Logotipo Sauces Turismo Digital" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="d4db0f86c522afaa===../../images/logo_sauces_turismo.jpg">
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-light-primary leading-tight truncate" data-design-text-token="title-md">SAUCES</span>
+            <span class="font-label text-label-sm text-light-secondary leading-tight truncate" data-design-text-token="label-sm">Gestión Municipal</span>
+          </div>
+        </div>
+
+        <nav aria-label="Menú de administración" class="p-gutter-sm flex flex-col gap-1">
+          <a href="../admin-panel/AdminPanel.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">dashboard</span>
+            <span>Inicio</span>
+          </a>
+          <a href="../admin-estadisticas/AdminEstadisticas.html#mapa-atractivos" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">landscape</span>
+            <span>Atractivos turísticos</span>
+          </a>
+          <a href="../admin-galeria/AdminGaleria.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">photo_library</span>
+            <span>Galería de atractivos</span>
+          </a>
+          <a href="../admin-camping-detalle/AdminCampingDetalle.html#registro-visitante" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">groups</span>
+            <span>Visitantes</span>
+          </a>
+          <a href="../admin-campings/AdminCampings.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">camping</span>
+            <span>Campings y balnearios</span>
+          </a>
+          <a href="../admin-emprendedores/AdminEmprendedores.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">storefront</span>
+            <span>Emprendedores</span>
+          </a>
+          <a href="../admin-emprendedores/AdminEmprendedores.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">hotel</span>
+            <span>Alojamientos</span>
+          </a>
+          <a href="../admin-eventos/AdminEventos.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">event</span>
+            <span>Eventos</span>
+          </a>
+          <a href="#tabla-reclamos" aria-current="page" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">build</span>
+              <span>Reclamos y mantenimiento</span>
+            </span>
+            <span id="sidebar-pending-badge" class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">3</span>
+          </a>
+          <a href="../admin-estadisticas/AdminEstadisticas.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">bar_chart</span>
+            <span>Estadísticas</span>
+          </a>
+          <a href="../admin-asistente/AdminAsistente.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">smart_toy</span>
+            <span>Asistente virtual</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-light-outline-variant">
+        <a href="../portal-inicio/PortalInicio.html" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change" data-design-text-token="label-sm">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+          <span>Ver portal público</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- ENCABEZADO SUPERIOR -->
+      <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl py-3.5 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <h1 class="font-headline text-title-lg text-light-on-surface leading-tight" data-design-text-token="title-lg">Reclamos y Mantenimiento</h1>
+              <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" class="inline-flex shrink-0 items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Datos de demostración</span>
+              </span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Recepción, asignación y seguimiento de incidencias en espacios turísticos</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <a href="#nuevo-reclamo" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg whitespace-nowrap shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_alert</span>
+            <span data-design-text-token="label-lg">Registrar reclamo</span>
+          </a>
+
+          <div class="flex items-center gap-gutter-sm pl-gutter-md border-l border-light-outline-variant shrink-0">
+            <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md shrink-0">
+              LM
+            </div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-lg text-light-on-surface leading-tight" data-design-text-token="label-lg">Laura Morales</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant leading-tight" data-design-text-token="label-sm">Oficina de Turismo</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- AVISO FLOTANTE -->
+      <div id="claim-toast" hidden role="status" class="fixed bottom-6 right-6 z-50 px-4 py-3 rounded-md bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg shadow-lg flex items-center gap-2">
+        <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">check_circle</span>
+        <span id="claim-toast-text">Reclamo registrado en modo demostración</span>
+      </div>
+
+      <!-- CONTENIDO PRINCIPAL -->
+      <main class="flex-1 p-gutter-xl pb-24 flex flex-col gap-gutter-xl max-w-[1280px] w-full">
+
+        <!-- 4 INDICADORES SOLICITADOS -->
+        <section aria-label="Resumen de reclamos" class="grid grid-cols-4 gap-gutter-md">
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reclamos recibidos</span>
+              <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">inbox</span>
+            </div>
+            <span id="kpi-recibidos" class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">24</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Total registrado (Demo)</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reclamos pendientes</span>
+              <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">schedule</span>
+            </div>
+            <span id="kpi-pendientes" class="font-headline text-headline-md text-light-secondary tabular-nums" data-design-text-token="headline-md">3</span>
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Sin asignar o por iniciar</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reclamos en proceso</span>
+              <span class="material-symbols-outlined text-[20px] text-light-tertiary" aria-hidden="true">engineering</span>
+            </div>
+            <span id="kpi-proceso" class="font-headline text-headline-md text-light-tertiary tabular-nums" data-design-text-token="headline-md">2</span>
+            <span class="font-label text-label-sm text-light-tertiary" data-design-text-token="label-sm">Cuadrilla trabajando</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reclamos solucionados</span>
+              <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">task_alt</span>
+            </div>
+            <span id="kpi-solucionados" class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">19</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Cerrados con conformidad</span>
+          </article>
+        </section>
+
+        <!-- TABLA DE INCIDENCIAS CON FILTROS POR LUGAR, CATEGORÍA Y ESTADO -->
+        <section id="tabla-reclamos" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden">
+          <div class="p-gutter-lg border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Listado de incidencias y reclamos</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Filtrá por lugar, categoría o estado para organizar las tareas de mantenimiento (Datos de demostración)</p>
+            </div>
+
+            <!-- Filtros solicitados -->
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <select id="filter-lugar" onchange="renderClaims()" aria-label="Filtrar por lugar" class="px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm text-light-on-surface">
+                <option value="todos">Todos los lugares</option>
+                <option value="Camping de Andolucas">Camping de Andolucas</option>
+                <option value="Espacio recreativo La Olla">Espacio recreativo La Olla</option>
+                <option value="Sitio Arqueológico de Hualco">Sitio Arqueológico de Hualco</option>
+                <option value="Cola de la Novia">Cola de la Novia</option>
+                <option value="Hito del Kilómetro 4.000">Hito del Kilómetro 4.000</option>
+                <option value="Balneario Los Sauces">Balneario Los Sauces</option>
+              </select>
+
+              <select id="filter-categoria" onchange="renderClaims()" aria-label="Filtrar por categoría" class="px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm text-light-on-surface">
+                <option value="todos">Todas las categorías</option>
+                <option value="Limpieza">Limpieza</option>
+                <option value="Sanitarios">Sanitarios</option>
+                <option value="Alumbrado">Alumbrado</option>
+                <option value="Cartelería">Cartelería</option>
+                <option value="Caminos">Caminos</option>
+                <option value="Instalaciones">Instalaciones</option>
+                <option value="Residuos">Residuos</option>
+                <option value="Otros">Otros</option>
+              </select>
+
+              <select id="filter-estado" onchange="renderClaims()" aria-label="Filtrar por estado" class="px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm text-light-on-surface">
+                <option value="todos">Todos los estados</option>
+                <option value="Pendiente">Pendiente</option>
+                <option value="En proceso">En proceso</option>
+                <option value="Solucionado">Solucionado</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">N° de reclamo</th>
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Fecha</th>
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Descripción</th>
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Lugar</th>
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Área responsable</th>
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Prioridad</th>
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Estado</th>
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant text-right" data-design-text-token="label-sm">Acción</th>
+                </tr>
+              </thead>
+              <tbody id="claims-tbody" class="divide-y divide-light-outline-variant font-body text-body-md">
+                <!-- Se completa dinámicamente -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- FORMULARIO PARA REGISTRAR NUEVO RECLAMO -->
+        <section id="nuevo-reclamo" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-light-outline-variant pb-gutter-md">
+            <div>
+              <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Registrar nuevo reclamo o tarea de mantenimiento</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Cargá el inconveniente, su ubicación y área responsable para iniciar el seguimiento.</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface-variant">8 categorías disponibles</span>
+          </div>
+
+          <form id="new-claim-form" class="grid grid-cols-12 gap-gutter-md">
+            <label class="col-span-4 flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Lugar turístico</span>
+              <select id="c-lugar" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+                <option value="Camping de Andolucas">Camping de Andolucas</option>
+                <option value="Espacio recreativo La Olla">Espacio recreativo La Olla</option>
+                <option value="Sitio Arqueológico de Hualco">Sitio Arqueológico de Hualco</option>
+                <option value="Cola de la Novia">Cola de la Novia</option>
+                <option value="Hito del Kilómetro 4.000">Hito del Kilómetro 4.000</option>
+                <option value="Balneario Los Sauces">Balneario Los Sauces</option>
+              </select>
+            </label>
+
+            <label class="col-span-4 flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Categoría</span>
+              <select id="c-categoria" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+                <option value="Limpieza">Limpieza</option>
+                <option value="Sanitarios">Sanitarios</option>
+                <option value="Alumbrado">Alumbrado</option>
+                <option value="Cartelería">Cartelería</option>
+                <option value="Caminos">Caminos</option>
+                <option value="Instalaciones">Instalaciones</option>
+                <option value="Residuos">Residuos</option>
+                <option value="Otros">Otros</option>
+              </select>
+            </label>
+
+            <label class="col-span-4 flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Prioridad</span>
+              <select id="c-prioridad" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+                <option value="Alta">Alta</option>
+                <option value="Media" selected>Media</option>
+                <option value="Baja">Baja</option>
+              </select>
+            </label>
+
+            <label class="col-span-6 flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Descripción del problema</span>
+              <input id="c-desc" type="text" required placeholder="Ej. Falta reposición de iluminación en sendero de acceso" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+            </label>
+
+            <label class="col-span-3 flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Ubicación exacta</span>
+              <input id="c-ubicacion" type="text" required placeholder="Ej. Sector parrillas norte" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+            </label>
+
+            <label class="col-span-3 flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Área responsable</span>
+              <select id="c-area" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+                <option value="Mantenimiento Urbano">Mantenimiento Urbano</option>
+                <option value="Servicios Públicos">Servicios Públicos</option>
+                <option value="Turismo Municipal">Turismo Municipal</option>
+                <option value="Obras y Vialidad">Obras y Vialidad</option>
+              </select>
+            </label>
+
+            <div class="col-span-12 flex flex-wrap items-center justify-between gap-gutter-md pt-2 border-t border-light-outline-variant">
+              <label class="cursor-pointer inline-flex items-center gap-2 px-3.5 py-2 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-surface-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_a_photo</span>
+                <span id="photo-label">Adjuntar fotografía del lugar (opcional)</span>
+                <input type="file" accept="image/*" class="sr-only" onchange="document.getElementById(&#39;photo-label&#39;).textContent = &#39;Fotografía adjuntada (Demo)&#39;">
+              </label>
+
+              <button type="submit" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">save</span>
+                <span>Guardar reclamo</span>
+              </button>
+            </div>
+          </form>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const claims = [
+      {
+        numero: 'REC-2026-041',
+        fecha: '22/12/2026',
+        descripcion: 'Luminaria apagada en acceso principal y zona de sanitarios',
+        categoria: 'Alumbrado',
+        lugar: 'Camping de Andolucas',
+        area: 'Servicios Públicos',
+        prioridad: 'Alta',
+        estado: 'En proceso'
+      },
+      {
+        numero: 'REC-2026-040',
+        fecha: '21/12/2026',
+        descripcion: 'Cartel informativo con pintura desgastada en mirador',
+        categoria: 'Cartelería',
+        lugar: 'Sitio Arqueológico de Hualco',
+        area: 'Turismo Municipal',
+        prioridad: 'Media',
+        estado: 'Pendiente'
+      },
+      {
+        numero: 'REC-2026-039',
+        fecha: '21/12/2026',
+        descripcion: 'Reparación de canilla y pérdida menor en lavatorios',
+        categoria: 'Sanitarios',
+        lugar: 'Espacio recreativo La Olla',
+        area: 'Mantenimiento Urbano',
+        prioridad: 'Alta',
+        estado: 'Pendiente'
+      },
+      {
+        numero: 'REC-2026-038',
+        fecha: '20/12/2026',
+        descripcion: 'Retiro de ramas y recolección extra tras viento fuerte',
+        categoria: 'Residuos',
+        lugar: 'Balneario Los Sauces',
+        area: 'Servicios Públicos',
+        prioridad: 'Media',
+        estado: 'En proceso'
+      },
+      {
+        numero: 'REC-2026-037',
+        fecha: '19/12/2026',
+        descripcion: 'Nivelación de huella de ripio en ingreso al sendero',
+        categoria: 'Caminos',
+        lugar: 'Cola de la Novia',
+        area: 'Obras y Vialidad',
+        prioridad: 'Baja',
+        estado: 'Pendiente'
+      },
+      {
+        numero: 'REC-2026-036',
+        fecha: '18/12/2026',
+        descripcion: 'Limpieza general y reposición de cestos en parador',
+        categoria: 'Limpieza',
+        lugar: 'Hito del Kilómetro 4.000',
+        area: 'Servicios Públicos',
+        prioridad: 'Media',
+        estado: 'Solucionado'
+      }
+    ];
+
+    function showToast(msg) {
+      const toast = document.getElementById('claim-toast');
+      document.getElementById('claim-toast-text').textContent = msg;
+      toast.hidden = false;
+      clearTimeout(window._cTimer);
+      window._cTimer = setTimeout(() => { toast.hidden = true; }, 3500);
+    }
+
+    function priorityBadge(p) {
+      if (p === 'Alta') return '<span class="inline-flex px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">Alta</span>';
+      if (p === 'Media') return '<span class="inline-flex px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Media</span>';
+      return '<span class="inline-flex px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">Baja</span>';
+    }
+
+    function statusBadge(s) {
+      if (s === 'Solucionado') return '<span class="inline-flex px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm">Solucionado</span>';
+      if (s === 'En proceso') return '<span class="inline-flex px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm">En proceso</span>';
+      return '<span class="inline-flex px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Pendiente</span>';
+    }
+
+    function renderClaims() {
+      const fLugar = document.getElementById('filter-lugar').value;
+      const fCat = document.getElementById('filter-categoria').value;
+      const fEst = document.getElementById('filter-estado').value;
+
+      const filtered = claims.filter(c =>
+        (fLugar === 'todos' || c.lugar === fLugar) &&
+        (fCat === 'todos' || c.categoria === fCat) &&
+        (fEst === 'todos' || c.estado === fEst)
+      );
+
+      const tbody = document.getElementById('claims-tbody');
+      tbody.innerHTML = filtered.map(c => `
+        <tr class="hover:bg-light-surface-container-low/60">
+          <td class="px-gutter-md py-3 font-mono text-mono-sm text-light-primary font-medium whitespace-nowrap">${c.numero}</td>
+          <td class="px-gutter-md py-3 tabular-nums text-light-on-surface-variant whitespace-nowrap">${c.fecha}</td>
+          <td class="px-gutter-md py-3">
+            <div class="font-medium text-light-on-surface">${c.descripcion}</div>
+            <div class="font-label text-label-sm text-light-on-surface-variant">Categoría: ${c.categoria}</div>
+          </td>
+          <td class="px-gutter-md py-3">${c.lugar}</td>
+          <td class="px-gutter-md py-3 text-light-on-surface-variant">${c.area}</td>
+          <td class="px-gutter-md py-3">${priorityBadge(c.prioridad)}</td>
+          <td class="px-gutter-md py-3">${statusBadge(c.estado)}</td>
+          <td class="px-gutter-md py-3 text-right whitespace-nowrap">
+            <a href="../admin-reclamo-detalle/AdminReclamoDetalle.html" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-surface-container font-label text-label-sm">
+              <span>Ver detalle</span>
+            </a>
+          </td>
+        </tr>
+      `).join('');
+
+      const pendientes = claims.filter(c => c.estado === 'Pendiente').length;
+      const proceso = claims.filter(c => c.estado === 'En proceso').length;
+      const solucionados = 18 + claims.filter(c => c.estado === 'Solucionado').length;
+      document.getElementById('kpi-recibidos').textContent = 18 + claims.length;
+      document.getElementById('kpi-pendientes').textContent = pendientes;
+      document.getElementById('kpi-proceso').textContent = proceso;
+      document.getElementById('kpi-solucionados').textContent = solucionados;
+      document.getElementById('sidebar-pending-badge').textContent = pendientes;
+    }
+
+    document.getElementById('new-claim-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nextNum = 42 + claims.length - 6;
+      claims.unshift({
+        numero: `REC-2026-0${nextNum}`,
+        fecha: '22/12/2026',
+        descripcion: document.getElementById('c-desc').value.trim(),
+        categoria: document.getElementById('c-categoria').value,
+        lugar: document.getElementById('c-lugar').value,
+        area: document.getElementById('c-area').value,
+        prioridad: document.getElementById('c-prioridad').value,
+        estado: 'Pendiente'
+      });
+      renderClaims();
+      e.target.reset();
+      document.getElementById('photo-label').textContent = 'Adjuntar fotografía del lugar (opcional)';
+      showToast('Reclamo registrado y asignado al listado (Demo)');
+    });
+
+    renderClaims();
+  </script>
+
+
+</body></html>

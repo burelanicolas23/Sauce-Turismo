@@ -1,0 +1,50 @@
+Get the 15 selected screens from my Stitch project using `npx @google/stitch`. See https://stitch.google.com/docs/cli/overview/ if you need to install or sign in.
+Project:
+Title: Sauces Turismo Digital Platform
+ID: 16975630366560328230
+Screens:
+1. Logotipo — Sauces Turismo Digital
+   ID: node_15631436395656331175
+   File: images/logo_sauces_turismo.jpg
+2. SAUCES TURISMO DIGITAL — Inicio (Móvil)
+   ID: node_15735159774807521700
+   File: screens/portal-inicio/PortalInicio.html
+3. SAUCES TURISMO DIGITAL — Detalle: Andolucas
+   ID: node_15453285072759405862
+   File: screens/detalle-andolucas/DetalleAndolucas.html
+4. SAUCES TURISMO DIGITAL — Emprendedores y Servicios
+   ID: node_16509863917698057216
+   File: screens/emprendedores/Emprendedores.html
+5. SAUCES TURISMO DIGITAL — Panel Municipal (1440×900)
+   ID: node_5129730140612621841
+   File: screens/admin-panel/AdminPanel.html
+6. SAUCES TURISMO DIGITAL — Campings y Balnearios
+   ID: node_12954597733956064304
+   File: screens/admin-campings/AdminCampings.html
+7. SAUCES TURISMO DIGITAL — Detalle: Hualco
+   ID: node_15878197100793380561
+   File: screens/detalle-hualco/DetalleHualco.html
+8. SAUCES TURISMO DIGITAL — Administración de Emprendedores
+   ID: node_10636855215519023826
+   File: screens/admin-emprendedores/AdminEmprendedores.html
+9. SAUCES TURISMO DIGITAL — Administración de Eventos y Festivales
+   ID: node_7376380177129438494
+   File: screens/admin-eventos/AdminEventos.html
+10. SAUCES TURISMO DIGITAL — Reclamos y Mantenimiento
+   ID: node_946120616363064246
+   File: screens/admin-reclamos/AdminReclamos.html
+11. SAUCES TURISMO DIGITAL — Detalle de Reclamo REC-2026-041
+   ID: node_16965308976103074634
+   File: screens/admin-reclamo-detalle/AdminReclamoDetalle.html
+12. SAUCES TURISMO DIGITAL — Estadísticas y Reportes
+   ID: node_18185844019692698084
+   File: screens/admin-estadisticas/AdminEstadisticas.html
+13. SAUCES TURISMO DIGITAL — Asistente: Sauces te guía
+   ID: node_3006189379401942321
+   File: screens/asistente-turistico/AsistenteTuristico.html
+14. SAUCES TURISMO DIGITAL — Administración del Asistente Virtual
+   ID: node_6671317710751105517
+   File: screens/admin-asistente/AdminAsistente.html
+15. SAUCES TURISMO DIGITAL — Galería de Atractivos
+   ID: node_10520355270927700025
+   File: screens/admin-galeria/AdminGaleria.html You can hotlink images from the html

@@ -1,0 +1,443 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sauces te guía — SAUCES TURISMO DIGITAL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2fd4d256fd07d059===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'olive-brand': '#4A6345',
+        'terracotta-brand': '#B85D3B',
+        'river-brand': '#3B6E75',
+        'light-primary': '#334B2F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A6345',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#994626',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1A00',
+        'light-tertiary': '#144C53',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B7ECF3',
+        'light-on-tertiary-container': '#00363C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE1',
+        'light-surface-container-high': '#EFE7DB',
+        'light-surface-container-highest': '#E9E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#DFE4D9',
+        'light-on-surface-variant': '#434840',
+        'light-outline': '#747970',
+        'light-outline-variant': '#C3C8BE',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#B2CEAA',
+        'dark-primary': '#B2CEAA',
+        'dark-on-primary': '#1F361C',
+        'dark-primary-container': '#4A6345',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB59B',
+        'dark-on-secondary': '#5C1A00',
+        'dark-secondary-container': '#7E3113',
+        'dark-on-secondary-container': '#FFEDE8',
+        'dark-tertiary': '#9CCFD7',
+        'dark-on-tertiary': '#00363C',
+        'dark-tertiary-container': '#30646B',
+        'dark-on-tertiary-container': '#CDF8FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#16130C',
+        'dark-on-background': '#E9E2D5',
+        'dark-surface': '#16130C',
+        'dark-surface-dim': '#16130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A22',
+        'dark-surface-container-highest': '#38342C',
+        'dark-on-surface': '#E9E2D5',
+        'dark-surface-variant': '#434840',
+        'dark-on-surface-variant': '#C3C8BE',
+        'dark-outline': '#8D9289',
+        'dark-outline-variant': '#434840',
+        'dark-inverse-surface': '#E9E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#4C6547',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-light-surface">
+
+    <!-- ENCABEZADO CONTEXTUAL DEL ASISTENTE -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <a href="../portal-inicio/PortalInicio.html" aria-label="Volver al inicio" class="inline-flex shrink-0 items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsiAN3vrEGZbqBHPZhtXMXmx6W-uO8mD1LYEpw3qib7z37zcY5Zx_Kace2RHowdOBXYMJTbVcs3pOV40dU--p2IEy-OZ_53pz3XKNN5bxsK0CHSJfVK2eWuVtrUNmViLyf4A5aoNHO15LQUPzWaeOoXC5N0HJY9cDK_eRiGaFzGERZlyjwXwcrDEOAjU5YOwa9tkFCBwaaRKe47-w_Gn8fzfJXt8epS35MkyC68cNp9BEmdOKLCTEpXrfeV6bQ" alt="Sauces te guía" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="d4db0f86c522afaa===../../images/logo_sauces_turismo.jpg">
+        <div class="min-w-0">
+          <h1 class="font-headline text-title-md text-light-primary leading-tight truncate" data-design-text-token="title-md">Sauces te guía</h1>
+          <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant leading-tight truncate" data-design-text-token="label-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+            Información oficial municipal
+          </span>
+        </div>
+      </div>
+
+      <button type="button" onclick="openContactModal()" class="inline-flex shrink-0 items-center gap-1.5 px-3 py-2 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">support_agent</span>
+        <span>Turismo</span>
+      </button>
+    </header>
+
+    <!-- AVISO DE INFORMACIÓN APROBADA -->
+    <div class="bg-light-surface-container-low border-b border-light-outline-variant px-gutter-md py-2 flex items-center gap-2">
+      <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0" aria-hidden="true">verified_user</span>
+      <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+        Solo mostramos datos aprobados por la Municipalidad. Si algo no está confirmado, podés consultar a Turismo.
+      </p>
+    </div>
+
+    <!-- ÁREA DE CONVERSACIÓN -->
+    <main id="chat-container" class="flex-1 px-gutter-md py-gutter-md pb-32 flex flex-col gap-gutter-md">
+
+      <!-- Mensaje inicial del asistente -->
+      <div class="flex items-start gap-2.5">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsiAN3vrEGZbqBHPZhtXMXmx6W-uO8mD1LYEpw3qib7z37zcY5Zx_Kace2RHowdOBXYMJTbVcs3pOV40dU--p2IEy-OZ_53pz3XKNN5bxsK0CHSJfVK2eWuVtrUNmViLyf4A5aoNHO15LQUPzWaeOoXC5N0HJY9cDK_eRiGaFzGERZlyjwXwcrDEOAjU5YOwa9tkFCBwaaRKe47-w_Gn8fzfJXt8epS35MkyC68cNp9BEmdOKLCTEpXrfeV6bQ" alt class="w-8 h-8 rounded-full object-cover border border-light-outline-variant shrink-0 mt-0.5" data-stitch-original-src="d4db0f86c522afaa===../../images/logo_sauces_turismo.jpg">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg rounded-tl-sm p-gutter-md shadow-sm flex flex-col gap-2 max-w-[85%]">
+          <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+            ¡Hola! Soy tu asistente turístico de San Blas de los Sauces. ¿Qué te gustaría conocer?
+          </p>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Elegí una opción rápida o escribí tu consulta abajo.</span>
+        </div>
+      </div>
+
+      <!-- 6 PREGUNTAS RÁPIDAS -->
+      <section aria-label="Preguntas rápidas" class="flex flex-wrap gap-2 pl-10">
+        <button type="button" onclick="askQuick(&#39;lugares&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-lowest border border-light-primary text-light-primary font-label text-label-sm hover:bg-light-surface-container-low text-left">
+          ¿Qué lugares puedo visitar?
+        </button>
+        <button type="button" onclick="askQuick(&#39;alojamiento&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low text-left">
+          ¿Dónde puedo alojarme?
+        </button>
+        <button type="button" onclick="askQuick(&#39;actividades&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low text-left">
+          ¿Qué actividades puedo realizar?
+        </button>
+        <button type="button" onclick="askQuick(&#39;comer&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low text-left">
+          ¿Dónde puedo comer?
+        </button>
+        <button type="button" onclick="askQuick(&#39;eventos&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low text-left">
+          ¿Qué eventos hay?
+        </button>
+        <button type="button" onclick="askQuick(&#39;llegar&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low text-left">
+          ¿Cómo llegar a los atractivos?
+        </button>
+      </section>
+
+      <!-- Ejemplo visual precargado de respuesta con tarjetas y fotos -->
+      <div class="flex justify-end">
+        <div class="bg-light-primary text-light-on-primary rounded-lg rounded-tr-sm px-gutter-md py-2.5 max-w-[80%]">
+          <p class="font-body text-body-md" data-design-text-token="body-md">¿Qué lugares puedo visitar?</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-2.5">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsiAN3vrEGZbqBHPZhtXMXmx6W-uO8mD1LYEpw3qib7z37zcY5Zx_Kace2RHowdOBXYMJTbVcs3pOV40dU--p2IEy-OZ_53pz3XKNN5bxsK0CHSJfVK2eWuVtrUNmViLyf4A5aoNHO15LQUPzWaeOoXC5N0HJY9cDK_eRiGaFzGERZlyjwXwcrDEOAjU5YOwa9tkFCBwaaRKe47-w_Gn8fzfJXt8epS35MkyC68cNp9BEmdOKLCTEpXrfeV6bQ" alt class="w-8 h-8 rounded-full object-cover border border-light-outline-variant shrink-0 mt-0.5" data-stitch-original-src="d4db0f86c522afaa===../../images/logo_sauces_turismo.jpg">
+        <div class="flex flex-col gap-2.5 max-w-[88%]">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg rounded-tl-sm p-gutter-md shadow-sm">
+            <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+              Estos son los atractivos principales aprobados por la Municipalidad para recorrer en el departamento:
+            </p>
+          </div>
+
+          <!-- Tarjetas visuales con fotografías -->
+          <div class="flex flex-col gap-2.5">
+            <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_2sYF7oF5zNdzdHFjtjDfGj3rzlzTuKetyYWrbLN6C3QRKF5JbWtwLBdwKG-JlMOnKnPFtW88ul1rut9jLmkCT7qglJsncrqDpLymzgd4d4M6cwFqRYymSjKZIN-99RCq6y4MwdS7ypTJbLd5PJa4cNkZkZu938qY2Jnxp8Cbngbdd63_LIXe-kImze7p8LuNT5jETlI4E55xi_1lvZd7AvC9DXgxWL27Nwv_m6rrNcp_" alt="Andolucas, San Blas de los Sauces" class="w-full h-32 object-cover" data-stitch-original-src="38536e3e2cccdbba===../../images/andolucas.jpg">
+              <div class="p-3 flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Andolucas</h2>
+                  <span class="px-2 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm">Habilitado</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Balneario natural junto al río, arboleda de sauces y zona de camping.</p>
+                <a href="../detalle-andolucas/DetalleAndolucas.html" class="mt-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-sm">
+                  <span>Conocer lugar</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRVe2FzqAAKReyn9_2134EAIzaMalLvslhXlBFDesmBiA83jLlzqmmXf_93El-Bf7Mx6VySxN8t0iHXdpdD53reVjG2iv_Ue5K5hO-7h0ltqJL94w_N3nm0JV-pESUkEfrZnDQwXPZ5vR6C0SQ57G96xF_cQ2IZggivMenMBnrLU2QqXryDht-1SfleZYhY36Hv2KMlv6n4XFhcKUlugfKK99YhHWk6HNk1LzkVpKAxv9qW9oszUa6XRA" alt="Sitio Arqueológico de Hualco" class="w-full h-28 object-cover" data-stitch-original-src="f3c6bc6b7d7d69c0===../../uploads/hualco-panorama-arqueologico-cebf4a.jpg">
+              <div class="p-3 flex flex-col gap-1">
+                <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Sitio Arqueológico de Hualco</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Patrimonio cultural originario con senderos y vistas al valle.</p>
+                <a href="../detalle-hualco/DetalleHualco.html" class="mt-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-sm">
+                  <span>Conocer lugar</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Botón destacado para contactar a Turismo Municipal -->
+      <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-2">
+        <div class="min-w-0">
+          <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">¿Necesitás datos actualizados?</p>
+          <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Consultá directamente con Turismo Municipal.</p>
+        </div>
+        <button type="button" onclick="openContactModal()" class="inline-flex shrink-0 items-center gap-1.5 px-3 py-2 rounded-md bg-light-secondary text-light-on-secondary font-label text-label-sm whitespace-nowrap">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+          <span>Contactar</span>
+        </button>
+      </div>
+
+      <!-- Mensajes dinámicos -->
+      <div id="dynamic-messages" class="flex flex-col gap-gutter-md"></div>
+
+    </main>
+
+    <!-- BARRA INFERIOR FIJA PARA ESCRIBIR CONSULTA -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-3">
+      <form id="chat-form" class="flex items-center gap-2">
+        <input id="chat-input" type="text" required placeholder="Escribí tu pregunta sobre San Blas..." class="flex-1 px-3.5 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-low font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+        <button type="submit" aria-label="Enviar consulta" class="w-11 h-11 shrink-0 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center hover:bg-light-primary-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">send</span>
+        </button>
+      </form>
+    </footer>
+
+  </div>
+
+  <!-- MODAL DE CONTACTO CON TURISMO MUNICIPAL -->
+  <div id="contact-modal" hidden role="dialog" aria-modal="true" aria-labelledby="contact-title" class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-end sm:items-center justify-center p-gutter-md">
+    <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant w-full max-w-sm p-gutter-lg flex flex-col gap-gutter-md shadow-xl">
+      <div class="flex items-center justify-between">
+        <h2 id="contact-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Oficina de Turismo Municipal</h2>
+        <button type="button" onclick="closeContactModal()" aria-label="Cerrar" class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+        Para horarios, tarifas actualizadas o estado de caminos, comunicate con nuestro equipo municipal (Datos de demostración):
+      </p>
+      <div class="flex flex-col gap-2 font-label text-label-sm">
+        <div class="p-2.5 rounded-md bg-light-surface-container-low flex items-center gap-2">
+          <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">location_on</span>
+          <span>Ruta Nacional 40 · San Blas de los Sauces, La Rioja</span>
+        </div>
+        <div class="p-2.5 rounded-md bg-light-surface-container-low flex items-center gap-2">
+          <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">call</span>
+          <span>Tel. Turismo (Demo): (0380) 400-0000</span>
+        </div>
+      </div>
+      <button type="button" onclick="closeContactModal()" class="w-full py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">
+        Entendido
+      </button>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="3749c499e8a0ca26===../../uploads/dsc03443-scaled-f4d66d.jpg|||b250cd1e6749a23d===../../images/emp_alojamiento.jpg|||93af4c12c15935e9===../../images/emp_guia_senderos.jpg|||921f30743419f5c7===../../images/emp_gastronomia.jpg|||d4db0f86c522afaa===../../images/logo_sauces_turismo.jpg">
+    const approvedResponses = {
+      lugares: {
+        question: '¿Qué lugares puedo visitar?',
+        text: 'Podés visitar Andolucas, La Olla, el Sitio Arqueológico de Hualco, la cascada Cola de la Novia y el Hito del Kilómetro 4.000.',
+        card: { img: 'https://lh3.googleusercontent.com/aida/ALJJyrDBwPeAgj_2Zd7YeF0tUohQn2NvUB0SEMGRDIbREpWa_fm7Zcu6NWQ514k-mB4Bej5mff-EotoGJkC-nM_1_FtM8-RGqFZW5IRGEczx9J0fXJE2hNBOWAJ3gzNOkFPCIgBVNTEGv_ic1Z_YaT6qw3_qosq4J1QNXmigfn0xt0Z6klIG15vguBxduiX-fJHC7GOphjIo6GkkvLQ_BGTaaa0nG6IO9H5mlhDd7pEfz8MhUNn-eKCby02bjXQ', title: 'La Olla', desc: 'Espacio recreativo natural ideal para disfrutar en familia.', link: '../detalle-andolucas/DetalleAndolucas.html' }
+      },
+      alojamiento: {
+        question: '¿Dónde puedo alojarme?',
+        text: 'En el directorio oficial de Emprendedores y Servicios podés consultar cabañas, posadas y campings habilitados en San Blas, Andolucas y localidades vecinas.',
+        card: { img: 'https://lh3.googleusercontent.com/aida/ALJJyrBpL2zRrrLnHK3KKaUBcuYFJd0W7ksegHOcR5H0puHJOhtNbzfOYonI44oqjp6jqQ-WIddzIP7Zez_283JuholAQJQ4PCoV6ShR1gWyY3xdEwZ5hTblMvdU3a018Q2VmRRP5kqw3cAfdmKFArvvk-pYDeWmQnjmlXPfoDSc5d-8Yr_Lryk2I6FAj74Fdl54z5eMGzrONpONNp4TeeVOY5HixkEDqlpanGs8VokVrH_nrWZN5yw_SREz1jI', title: 'Alojamientos locales', desc: 'Consultá opciones habilitadas y contacto directo por WhatsApp.', link: '../emprendedores/Emprendedores.html' }
+      },
+      actividades: {
+        question: '¿Qué actividades puedo realizar?',
+        text: 'Senderismo guiado, recorridos arqueológicos en Hualco, días de río en Andolucas y La Olla, y ferias de artesanos.',
+        card: { img: 'https://lh3.googleusercontent.com/aida/ALJJyrAW9d-Di-sr3cTkzGBtZPXEof6G-zckYL8n7MRipp3eW4mOu2Y-MXG8MdhTYNL_jRPQAX5vUzbH6tU4qx_PNV_ql3i7He3siz-Ly3KZfwVwvtIOE-P5UyhyaOHESeyTQkIqSDjzNyQKMblxTpnPGcT6sq5WbcpEumKYX9yT_L6hXUGrfyVRHriUccGllkxxWJ2jEcmg4QEYnQTRgWYSpxCRznuW98eByvkJdOjf5HW6oPN_E0TsUSnshURiZw', title: 'Guías y senderismo', desc: 'Caminatas y paseos por quebradas del Velasco.', link: '../emprendedores/Emprendedores.html' }
+      },
+      comer: {
+        question: '¿Dónde puedo comer?',
+        text: 'Contamos con comedores regionales, empanadas al horno de barro, dulces caseros y productos típicos en todo el valle.',
+        card: { img: 'https://lh3.googleusercontent.com/aida/ALJJyrA5ivsrl1Q88JsA-SpFlbyjr5YAf9EXwTNlvSn9QpDytwipEwvTpkdVXLg1rfWNSzaq8JD72hxi5B0FzrvdZ76ChNQIsttb4p7YF6mJyzd1F80Z0qR31Yqip_ntqPrq6rU3D9v_jAgZW2rJZIQPeUCtvUE1PVdnhjukfwuBfIzgPrL85r-Zva0WC3tq8dMYbKlW9Opxt-r6KKwmdhikFlkgyZcDyuHnexhPXaXNvFWszNbJslnzsr-nPUw', title: 'Gastronomía regional', desc: 'Descubrí emprendimientos gastronómicos locales.', link: '../emprendedores/Emprendedores.html' }
+      },
+      eventos: {
+        question: '¿Qué eventos hay?',
+        text: 'Las fechas y horarios de festivales y peñas están sujetos a confirmación municipal. Consultá la agenda oficial o escribí a Turismo Municipal.',
+        card: null
+      },
+      llegar: {
+        question: '¿Cómo llegar a los atractivos?',
+        text: 'El acceso principal al departamento es por la Ruta Nacional 40. Cada atractivo cuenta con indicaciones detalladas en su ficha oficial.',
+        card: null
+      }
+    };
+
+    function appendTurn(userText, botText, card) {
+      const container = document.getElementById('dynamic-messages');
+      const userEl = document.createElement('div');
+      userEl.className = 'flex justify-end';
+      userEl.innerHTML = `<div class="bg-light-primary text-light-on-primary rounded-lg rounded-tr-sm px-gutter-md py-2.5 max-w-[80%]"><p class="font-body text-body-md">${userText}</p></div>`;
+      container.appendChild(userEl);
+
+      const botEl = document.createElement('div');
+      botEl.className = 'flex items-start gap-2.5';
+      let cardHtml = '';
+      if (card) {
+        cardHtml = `
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden shadow-sm">
+            <img src="${card.img}" alt="${card.title}" class="w-full h-28 object-cover">
+            <div class="p-3 flex flex-col gap-1">
+              <h3 class="font-headline text-title-md text-light-on-surface">${card.title}</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">${card.desc}</p>
+              <a href="${card.link}" class="mt-1 inline-flex items-center gap-1 font-label text-label-sm text-light-primary">Ver más →</a>
+            </div>
+          </article>
+        `;
+      }
+      botEl.innerHTML = `
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsiAN3vrEGZbqBHPZhtXMXmx6W-uO8mD1LYEpw3qib7z37zcY5Zx_Kace2RHowdOBXYMJTbVcs3pOV40dU--p2IEy-OZ_53pz3XKNN5bxsK0CHSJfVK2eWuVtrUNmViLyf4A5aoNHO15LQUPzWaeOoXC5N0HJY9cDK_eRiGaFzGERZlyjwXwcrDEOAjU5YOwa9tkFCBwaaRKe47-w_Gn8fzfJXt8epS35MkyC68cNp9BEmdOKLCTEpXrfeV6bQ" alt="" class="w-8 h-8 rounded-full object-cover border border-light-outline-variant shrink-0 mt-0.5">
+        <div class="flex flex-col gap-2 max-w-[85%]">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg rounded-tl-sm p-gutter-md shadow-sm">
+            <p class="font-body text-body-md text-light-on-surface">${botText}</p>
+          </div>
+          ${cardHtml}
+        </div>
+      `;
+      container.appendChild(botEl);
+      botEl.scrollIntoView({ behavior: 'smooth', block: 'end' });
+    }
+
+    function askQuick(key) {
+      const item = approvedResponses[key];
+      if (!item) return;
+      appendTurn(item.question, item.text, item.card);
+    }
+
+    document.getElementById('chat-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const input = document.getElementById('chat-input');
+      const text = input.value.trim();
+      if (!text) return;
+      const lower = text.toLowerCase();
+      if (lower.includes('lugar') || lower.includes('visitar') || lower.includes('andolucas')) {
+        askQuick('lugares');
+      } else if (lower.includes('aloja') || lower.includes('cabaña') || lower.includes('dormir')) {
+        askQuick('alojamiento');
+      } else if (lower.includes('comer') || lower.includes('gastronom')) {
+        askQuick('comer');
+      } else {
+        appendTurn(
+          text,
+          'No cuento con información oficial confirmada para esa consulta. Para darte un dato seguro y actualizado, te recomiendo contactar a la oficina de Turismo Municipal.',
+          null
+        );
+      }
+      input.value = '';
+    });
+
+    function openContactModal() {
+      document.getElementById('contact-modal').hidden = false;
+    }
+
+    function closeContactModal() {
+      document.getElementById('contact-modal').hidden = true;
+    }
+  </script>
+
+
+</body></html>

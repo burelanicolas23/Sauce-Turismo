@@ -1,0 +1,886 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventos y Festivales — SAUCES TURISMO DIGITAL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2fd4d256fd07d059===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'olive-brand': '#4A6345',
+        'terracotta-brand': '#B85D3B',
+        'river-brand': '#3B6E75',
+        'light-primary': '#334B2F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A6345',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#994626',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1A00',
+        'light-tertiary': '#144C53',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B7ECF3',
+        'light-on-tertiary-container': '#00363C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE1',
+        'light-surface-container-high': '#EFE7DB',
+        'light-surface-container-highest': '#E9E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#DFE4D9',
+        'light-on-surface-variant': '#434840',
+        'light-outline': '#747970',
+        'light-outline-variant': '#C3C8BE',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#B2CEAA',
+        'dark-primary': '#B2CEAA',
+        'dark-on-primary': '#1F361C',
+        'dark-primary-container': '#4A6345',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB59B',
+        'dark-on-secondary': '#5C1A00',
+        'dark-secondary-container': '#7E3113',
+        'dark-on-secondary-container': '#FFEDE8',
+        'dark-tertiary': '#9CCFD7',
+        'dark-on-tertiary': '#00363C',
+        'dark-tertiary-container': '#30646B',
+        'dark-on-tertiary-container': '#CDF8FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#16130C',
+        'dark-on-background': '#E9E2D5',
+        'dark-surface': '#16130C',
+        'dark-surface-dim': '#16130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A22',
+        'dark-surface-container-highest': '#38342C',
+        'dark-on-surface': '#E9E2D5',
+        'dark-surface-variant': '#434840',
+        'dark-on-surface-variant': '#C3C8BE',
+        'dark-outline': '#8D9289',
+        'dark-outline-variant': '#434840',
+        'dark-inverse-surface': '#E9E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#4C6547',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+
+    <!-- BARRA LATERAL IZQUIERDA (idéntica al Panel Municipal) -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant flex flex-col justify-between">
+      <div>
+        <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsiAN3vrEGZbqBHPZhtXMXmx6W-uO8mD1LYEpw3qib7z37zcY5Zx_Kace2RHowdOBXYMJTbVcs3pOV40dU--p2IEy-OZ_53pz3XKNN5bxsK0CHSJfVK2eWuVtrUNmViLyf4A5aoNHO15LQUPzWaeOoXC5N0HJY9cDK_eRiGaFzGERZlyjwXwcrDEOAjU5YOwa9tkFCBwaaRKe47-w_Gn8fzfJXt8epS35MkyC68cNp9BEmdOKLCTEpXrfeV6bQ" alt="Logotipo Sauces Turismo Digital" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="d4db0f86c522afaa===../../images/logo_sauces_turismo.jpg">
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-light-primary leading-tight truncate" data-design-text-token="title-md">SAUCES</span>
+            <span class="font-label text-label-sm text-light-secondary leading-tight truncate" data-design-text-token="label-sm">Gestión Municipal</span>
+          </div>
+        </div>
+
+        <nav aria-label="Menú de administración" class="p-gutter-sm flex flex-col gap-1">
+          <a href="../admin-panel/AdminPanel.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">dashboard</span>
+            <span>Inicio</span>
+          </a>
+          <a href="../admin-estadisticas/AdminEstadisticas.html#mapa-atractivos" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">landscape</span>
+            <span>Atractivos turísticos</span>
+          </a>
+          <a href="../admin-galeria/AdminGaleria.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">photo_library</span>
+            <span>Galería de atractivos</span>
+          </a>
+          <a href="../admin-camping-detalle/AdminCampingDetalle.html#registro-visitante" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">groups</span>
+            <span>Visitantes</span>
+          </a>
+          <a href="../admin-campings/AdminCampings.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">camping</span>
+            <span>Campings y balnearios</span>
+          </a>
+          <a href="../admin-emprendedores/AdminEmprendedores.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">storefront</span>
+            <span>Emprendedores</span>
+          </a>
+          <a href="../admin-emprendedores/AdminEmprendedores.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">hotel</span>
+            <span>Alojamientos</span>
+          </a>
+          <a href="#calendario-eventos" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event</span>
+            <span>Eventos</span>
+          </a>
+          <a href="../admin-reclamos/AdminReclamos.html" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">build</span>
+              <span>Reclamos y mantenimiento</span>
+            </span>
+            <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">5</span>
+          </a>
+          <a href="../admin-estadisticas/AdminEstadisticas.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">bar_chart</span>
+            <span>Estadísticas</span>
+          </a>
+          <a href="../admin-asistente/AdminAsistente.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">smart_toy</span>
+            <span>Asistente virtual</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-light-outline-variant">
+        <a href="../portal-inicio/PortalInicio.html" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change" data-design-text-token="label-sm">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+          <span>Ver portal público</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- ENCABEZADO SUPERIOR -->
+      <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl py-3.5 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <h1 class="font-headline text-title-lg text-light-on-surface leading-tight" data-design-text-token="title-lg">Eventos y Festivales</h1>
+              <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" class="inline-flex shrink-0 items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Datos de demostración</span>
+              </span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Organización de fiestas regionales, ferias artesanales y actividades culturales</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <a href="#crear-evento" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg whitespace-nowrap shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-lg">Crear evento</span>
+          </a>
+
+          <div class="flex items-center gap-gutter-sm pl-gutter-md border-l border-light-outline-variant shrink-0">
+            <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md shrink-0">
+              LM
+            </div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-lg text-light-on-surface leading-tight" data-design-text-token="label-lg">Laura Morales</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant leading-tight" data-design-text-token="label-sm">Oficina de Turismo</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- AVISO FLOTANTE -->
+      <div id="event-toast" hidden role="status" class="fixed bottom-6 right-6 z-50 px-4 py-3 rounded-md bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg shadow-lg flex items-center gap-2">
+        <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">check_circle</span>
+        <span id="event-toast-text">Cambio guardado en modo demostración</span>
+      </div>
+
+      <!-- CONTENIDO PRINCIPAL -->
+      <main class="flex-1 p-gutter-xl pb-24 flex flex-col gap-gutter-xl max-w-[1280px] w-full">
+
+        <!-- 6 INDICADORES SOLICITADOS -->
+        <section aria-label="Indicadores de eventos y festivales" class="grid grid-cols-6 gap-gutter-md">
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Próximos eventos</span>
+            <span id="kpi-proximos" class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">4</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">En agenda (Demo)</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Eventos realizados</span>
+            <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">12</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Temporada actual</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Artistas registrados</span>
+            <span id="kpi-artistas" class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">8</span>
+            <span class="font-label text-label-sm text-light-tertiary" data-design-text-token="label-sm">Grupos y solistas</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Artesanos inscriptos</span>
+            <span id="kpi-artesanos" class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">16</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Feria regional</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Puestos comerciales</span>
+            <span id="kpi-puestos" class="font-headline text-headline-md text-light-secondary tabular-nums" data-design-text-token="headline-md">14</span>
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Gastronómicos y feria</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Participantes totales</span>
+            <span id="kpi-participantes" class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">38</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Inscriptos (Demo)</span>
+          </article>
+        </section>
+
+        <!-- CALENDARIO DE EVENTOS + FIESTA REGIONAL DESTACADA Y CREACIÓN DE EVENTO -->
+        <section id="calendario-eventos" class="grid grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Calendario de eventos -->
+          <article class="col-span-5 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Calendario de eventos</h2>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Enero 2027 · Datos de demostración</p>
+              </div>
+              <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">calendar_month</span>
+            </div>
+
+            <!-- Grilla del mes -->
+            <div class="grid grid-cols-7 gap-1 text-center">
+              <span class="py-1 font-label text-label-sm text-light-on-surface-variant">Lu</span>
+              <span class="py-1 font-label text-label-sm text-light-on-surface-variant">Ma</span>
+              <span class="py-1 font-label text-label-sm text-light-on-surface-variant">Mi</span>
+              <span class="py-1 font-label text-label-sm text-light-on-surface-variant">Ju</span>
+              <span class="py-1 font-label text-label-sm text-light-on-surface-variant">Vi</span>
+              <span class="py-1 font-label text-label-sm text-light-on-surface-variant">Sá</span>
+              <span class="py-1 font-label text-label-sm text-light-on-surface-variant">Do</span>
+
+              <span class="py-2 text-body-md rounded bg-light-surface-container-low text-light-on-surface-variant">28</span>
+              <span class="py-2 text-body-md rounded bg-light-surface-container-low text-light-on-surface-variant">29</span>
+              <span class="py-2 text-body-md rounded bg-light-surface-container-low text-light-on-surface-variant">30</span>
+              <span class="py-2 text-body-md rounded bg-light-surface-container-low text-light-on-surface-variant">31</span>
+              <span class="py-2 text-body-md rounded">1</span>
+              <span class="py-2 text-body-md rounded">2</span>
+              <span class="py-2 text-body-md rounded">3</span>
+
+              <span class="py-2 text-body-md rounded">4</span>
+              <span class="py-2 text-body-md rounded">5</span>
+              <span class="py-2 text-body-md rounded">6</span>
+              <span class="py-2 text-body-md rounded">7</span>
+              <span class="py-2 text-body-md rounded">8</span>
+              <button type="button" onclick="selectEvent(&#39;feria&#39;)" class="py-2 text-body-md rounded bg-light-tertiary-container text-light-on-tertiary-container font-semibold">9</button>
+              <span class="py-2 text-body-md rounded">10</span>
+
+              <span class="py-2 text-body-md rounded">11</span>
+              <span class="py-2 text-body-md rounded">12</span>
+              <span class="py-2 text-body-md rounded">13</span>
+              <span class="py-2 text-body-md rounded">14</span>
+              <span class="py-2 text-body-md rounded">15</span>
+              <button type="button" onclick="selectEvent(&#39;sauce&#39;)" class="py-2 text-body-md rounded bg-light-primary text-light-on-primary font-semibold">16</button>
+              <button type="button" onclick="selectEvent(&#39;sauce&#39;)" class="py-2 text-body-md rounded bg-light-primary text-light-on-primary font-semibold">17</button>
+
+              <span class="py-2 text-body-md rounded">18</span>
+              <span class="py-2 text-body-md rounded">19</span>
+              <span class="py-2 text-body-md rounded">20</span>
+              <span class="py-2 text-body-md rounded">21</span>
+              <span class="py-2 text-body-md rounded">22</span>
+              <button type="button" onclick="selectEvent(&#39;pena&#39;)" class="py-2 text-body-md rounded bg-light-secondary-container text-light-on-secondary-container font-semibold">23</button>
+              <span class="py-2 text-body-md rounded">24</span>
+
+              <span class="py-2 text-body-md rounded">25</span>
+              <span class="py-2 text-body-md rounded">26</span>
+              <span class="py-2 text-body-md rounded">27</span>
+              <span class="py-2 text-body-md rounded">28</span>
+              <span class="py-2 text-body-md rounded">29</span>
+              <button type="button" onclick="selectEvent(&#39;senderismo&#39;)" class="py-2 text-body-md rounded bg-light-tertiary-container text-light-on-tertiary-container font-semibold">30</button>
+              <span class="py-2 text-body-md rounded">31</span>
+            </div>
+
+            <!-- Lista de eventos en agenda -->
+            <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Agenda del mes (Demo)</span>
+              <ul id="event-list" class="flex flex-col gap-2">
+                <li class="p-2.5 rounded-md bg-light-surface-container-low border border-light-primary flex items-center justify-between gap-2">
+                  <div>
+                    <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Fiesta Regional del Sauce y la Tradición (Demo)</p>
+                    <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">16 y 17 Ene · Predio Municipal Andolucas</p>
+                  </div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm shrink-0">Confirmado</span>
+                </li>
+                <li class="p-2.5 rounded-md bg-light-surface-container-low flex items-center justify-between gap-2">
+                  <div>
+                    <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Feria de Artesanos del Valle (Demo)</p>
+                    <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">09 Ene · Plaza San Blas</p>
+                  </div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0">Realizado</span>
+                </li>
+                <li class="p-2.5 rounded-md bg-light-surface-container-low flex items-center justify-between gap-2">
+                  <div>
+                    <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Peña Folklórica de Verano (Demo)</p>
+                    <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">23 Ene · Anfiteatro Los Robles</p>
+                  </div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0">En planificación</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Ejemplo visual: Fiesta Regional + Crear / Editar evento -->
+          <div class="col-span-7 flex flex-col gap-gutter-lg">
+
+            <!-- Tarjeta del evento regional activo -->
+            <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden">
+              <div class="grid grid-cols-12">
+                <div class="col-span-5 relative min-h-[210px] bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQqxJPRlHS54RSef8O5ODcdWVzVu-_UtdYUBdFFVV0dqXVHapLGRkeRfqikzple4El_89FdIo2x9oELBwQRDuA-Lptg1O4zTCiE1IOHVoXGQjfPq8PKcK5djnc4ETl233QYVAGAutQLQDlz2Qa54ET2IrA-5xF0rJoZAkjEqaO56dlx8-trMGSqo_OyapCI-hnsBSKDBMZw_5iPl-CneySlcxaw1xQJWGlcABgybPqXoYvNphhBXIy7rmFpyO_" alt="Paisaje de San Blas de los Sauces para la Fiesta Regional del Sauce" class="w-full h-full object-cover" data-stitch-original-src="c56ed9c8888a551e===../../images/san_blas_rio_paisaje.jpg">
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm shadow-sm" data-design-text-token="label-sm">
+                    Evento de demostración
+                  </span>
+                </div>
+
+                <div class="col-span-7 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-1.5">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">FIESTA REGIONAL EN ORGANIZACIÓN</span>
+                      <span id="active-event-badge" class="px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm">Confirmado</span>
+                    </div>
+                    <h2 id="active-event-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Fiesta Regional del Sauce y la Tradición (Ejemplo)</h2>
+                    <p id="active-event-desc" class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">Celebración cultural con grupos folklóricos riojanos, feria de artesanos locales y patio de comidas regionales junto al río.</p>
+                    <div class="flex flex-wrap items-center gap-gutter-md pt-1 font-label text-label-sm text-light-on-surface-variant">
+                      <span class="flex items-center gap-1">
+                        <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">calendar_today</span>
+                        <span id="active-event-date">16 y 17 de enero · 18:00 hs</span>
+                      </span>
+                      <span class="flex items-center gap-1">
+                        <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">location_on</span>
+                        <span id="active-event-place">Predio Municipal de Andolucas</span>
+                      </span>
+                    </div>
+                  </div>
+
+                  <!-- Modificar estado de organización -->
+                  <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <label class="flex items-center gap-2 font-label text-label-sm text-light-on-surface">
+                      <span>Estado de organización:</span>
+                      <select id="event-status-select" onchange="updateEventStatus(this.value)" class="py-1.5 px-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-low font-label text-label-sm text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                        <option value="En planificación">En planificación</option>
+                        <option value="Confirmado" selected>Confirmado</option>
+                        <option value="En curso">En curso</option>
+                        <option value="Finalizado">Finalizado</option>
+                      </select>
+                    </label>
+                    <a href="#mapa-feria" class="font-label text-label-sm text-light-primary hover:underline">Ver mapa de puestos</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Formulario rápido para crear un nuevo evento -->
+            <article id="crear-evento" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Crear nuevo evento o festival</h2>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Se agrega al calendario municipal</span>
+              </div>
+
+              <form id="create-event-form" class="grid grid-cols-3 gap-gutter-sm">
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Nombre del evento</span>
+                  <input id="new-ev-name" type="text" required placeholder="Ej. Encuentro de Copleras (Demo)" class="px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Fecha</span>
+                  <input id="new-ev-date" type="text" required placeholder="Ej. 30 Ene · 19:00 hs" class="px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Lugar</span>
+                  <input id="new-ev-place" type="text" required placeholder="Ej. Plaza de Shaqui" class="px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+                </label>
+                <label class="col-span-2 flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Descripción breve</span>
+                  <input id="new-ev-desc" type="text" required placeholder="Actividades culturales, música y feria de productores locales." class="px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+                </label>
+                <div class="flex items-end">
+                  <button type="submit" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">event_available</span>
+                    <span>Guardar evento</span>
+                  </button>
+                </div>
+              </form>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- MAPA DE DISTRIBUCIÓN DE PUESTOS DE LA FERIA -->
+        <section id="mapa-feria" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Mapa de distribución de puestos — Fiesta Regional del Sauce (Demo)</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Hacé clic en cualquier espacio del predio para consultar o asignar un artesano o puesto gastronómico</p>
+            </div>
+            <div class="flex items-center gap-gutter-md font-label text-label-sm">
+              <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-light-primary inline-block"></span> Ocupado</span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-light-surface-container border border-light-outline-variant inline-block"></span> Disponible</span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-light-secondary-container border border-light-secondary inline-block"></span> Gastronomía</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-12 gap-gutter-lg items-start">
+            <!-- Plano esquemático del predio -->
+            <div class="col-span-8 bg-light-surface-container-low rounded-lg border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+              <!-- Escenario Mayor -->
+              <div class="p-3 rounded-md bg-light-tertiary text-light-on-tertiary flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">music_note</span>
+                  <span class="font-headline text-title-md" data-design-text-token="title-md">Escenario Mayor &#34;Río Los Sauces&#34;</span>
+                </div>
+                <span class="font-label text-label-sm opacity-90">Artistas y grupos musicales · Sector Norte</span>
+              </div>
+
+              <!-- Pasillo Central + Sectores -->
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <!-- Sector Artesanos -->
+                <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-3 flex flex-col gap-2">
+                  <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Sector Artesanos (A1 – A4)</span>
+                  <div id="map-artesanos" class="grid grid-cols-2 gap-2">
+                    <!-- Se completa por JS -->
+                  </div>
+                </div>
+
+                <!-- Sector Gastronómico -->
+                <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-3 flex flex-col gap-2">
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Patio Gastronómico (G1 – G4)</span>
+                  <div id="map-gastronomia" class="grid grid-cols-2 gap-2">
+                    <!-- Se completa por JS -->
+                  </div>
+                </div>
+              </div>
+
+              <!-- Servicios del predio -->
+              <div class="grid grid-cols-3 gap-gutter-sm text-center font-label text-label-sm text-light-on-surface-variant">
+                <div class="p-2 rounded bg-light-surface-container border border-light-outline-variant flex items-center justify-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">info</span>
+                  <span>Stand Turismo Municipal</span>
+                </div>
+                <div class="p-2 rounded bg-light-surface-container border border-light-outline-variant flex items-center justify-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">wc</span>
+                  <span>Sanitarios Públicos</span>
+                </div>
+                <div class="p-2 rounded bg-light-surface-container border border-light-outline-variant flex items-center justify-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">medical_services</span>
+                  <span>Primeros Auxilios / Acceso</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Detalle del puesto seleccionado -->
+            <div class="col-span-4 bg-light-surface-container-low rounded-lg border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">ESPACIO SELECCIONADO</span>
+              <h3 id="stall-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Puesto A1 — Artesanos</h3>
+              <p id="stall-occupant" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Asignado a: Telar del Valle (Demo)</p>
+              <div class="pt-2 border-t border-light-outline-variant flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-light-on-surface-variant">Medidas estándar: 3 m × 3 m · Toma eléctrica habilitada</span>
+                <a href="#registrar-participante" onclick="preselectSpace()" class="mt-2 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">assignment_ind</span>
+                  <span>Asignar o cambiar participante</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TABLA DE INSCRIPTOS Y SU ESTADO + FORMULARIO DE INSCRIPCIÓN -->
+        <section id="tabla-inscriptos" class="grid grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Tabla de inscriptos -->
+          <article class="col-span-8 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden">
+            <div class="p-gutter-lg border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <div>
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Inscriptos y estado de participación</h2>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Artistas, artesanos y puestos gastronómicos (Datos de demostración)</p>
+              </div>
+
+              <div class="inline-flex rounded-md bg-light-surface-container-low p-1 border border-light-outline-variant">
+                <button type="button" onclick="filterParticipants(&#39;todos&#39;)" id="ptab-todos" class="px-2.5 py-1 rounded font-label text-label-sm bg-light-primary text-light-on-primary">Todos</button>
+                <button type="button" onclick="filterParticipants(&#39;Artista&#39;)" id="ptab-artista" class="px-2.5 py-1 rounded font-label text-label-sm text-light-on-surface-variant">Artistas</button>
+                <button type="button" onclick="filterParticipants(&#39;Artesano&#39;)" id="ptab-artesano" class="px-2.5 py-1 rounded font-label text-label-sm text-light-on-surface-variant">Artesanos</button>
+                <button type="button" onclick="filterParticipants(&#39;Gastronómico&#39;)" id="ptab-gastronomico" class="px-2.5 py-1 rounded font-label text-label-sm text-light-on-surface-variant">Gastronómicos</button>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Participante / Grupo</th>
+                    <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Tipo</th>
+                    <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Espacio asignado</th>
+                    <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Estado</th>
+                    <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant text-right" data-design-text-token="label-sm">Acciones</th>
+                  </tr>
+                </thead>
+                <tbody id="participants-tbody" class="divide-y divide-light-outline-variant font-body text-body-md">
+                  <!-- Se completa por JS -->
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Formulario de inscripción (Artistas, Artesanos, Puestos gastronómicos) -->
+          <article id="registrar-participante" class="col-span-4 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Inscribir participante o puesto</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Registrá artistas, artesanos o puestos gastronómicos y asignales un lugar.</p>
+            </div>
+
+            <form id="participant-form" class="flex flex-col gap-gutter-sm">
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Tipo de inscripción</span>
+                <select id="p-tipo" class="px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+                  <option value="Artista">Artista o grupo musical</option>
+                  <option value="Artesano">Artesano / Manualidades</option>
+                  <option value="Gastronómico">Puesto gastronómico</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Nombre del grupo o puesto</span>
+                <input id="p-nombre" type="text" required placeholder="Ej. Dúo Los Sauces (Demo)" class="px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+              </label>
+
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Espacio asignado</span>
+                <select id="p-espacio" class="px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+                  <option value="Escenario Mayor (21:30 hs)">Escenario Mayor (21:30 hs)</option>
+                  <option value="A1">Puesto A1 — Artesanos</option>
+                  <option value="A2">Puesto A2 — Artesanos</option>
+                  <option value="A3">Puesto A3 — Artesanos</option>
+                  <option value="A4">Puesto A4 — Artesanos</option>
+                  <option value="G1">Puesto G1 — Gastronomía</option>
+                  <option value="G2">Puesto G2 — Gastronomía</option>
+                  <option value="G3">Puesto G3 — Gastronomía</option>
+                  <option value="G4">Puesto G4 — Gastronomía</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Estado</span>
+                <select id="p-estado" class="px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+                  <option value="Confirmado">Confirmado</option>
+                  <option value="Pendiente">Pendiente de confirmación</option>
+                </select>
+              </label>
+
+              <button type="submit" class="mt-2 w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_add</span>
+                <span>Registrar inscripto</span>
+              </button>
+            </form>
+          </article>
+
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    let selectedSpace = 'A1';
+    let participantFilter = 'todos';
+
+    const participants = [
+      { id: 1, nombre: 'Conjunto Folklórico Valle Norte (Demo)', tipo: 'Artista', espacio: 'Escenario Mayor (22:00 hs)', estado: 'Confirmado' },
+      { id: 2, nombre: 'Telar del Valle (Demo)', tipo: 'Artesano', espacio: 'A1', estado: 'Confirmado' },
+      { id: 3, nombre: 'Cerámica de Hualco (Demo)', tipo: 'Artesano', espacio: 'A2', estado: 'Confirmado' },
+      { id: 4, nombre: 'Empanadas Doña Rosa (Demo)', tipo: 'Gastronómico', espacio: 'G1', estado: 'Confirmado' },
+      { id: 5, nombre: 'Asado y Locro Criollo (Demo)', tipo: 'Gastronómico', espacio: 'G2', estado: 'Pendiente' },
+      { id: 6, nombre: 'Copleras de San Blas (Demo)', tipo: 'Artista', espacio: 'Escenario Mayor (20:30 hs)', estado: 'Pendiente' }
+    ];
+
+    const stallCodes = {
+      artesanos: ['A1', 'A2', 'A3', 'A4'],
+      gastronomia: ['G1', 'G2', 'G3', 'G4']
+    };
+
+    function showToast(msg) {
+      const toast = document.getElementById('event-toast');
+      document.getElementById('event-toast-text').textContent = msg;
+      toast.hidden = false;
+      clearTimeout(window._evTimer);
+      window._evTimer = setTimeout(() => { toast.hidden = true; }, 3500);
+    }
+
+    function updateEventStatus(status) {
+      const badge = document.getElementById('active-event-badge');
+      badge.textContent = status;
+      showToast(`Estado del evento actualizado a: ${status}`);
+    }
+
+    function selectEvent(key) {
+      const data = {
+        sauce: {
+          title: 'Fiesta Regional del Sauce y la Tradición (Ejemplo)',
+          date: '16 y 17 de enero · 18:00 hs',
+          place: 'Predio Municipal de Andolucas',
+          desc: 'Celebración cultural con grupos folklóricos riojanos, feria de artesanos locales y patio de comidas regionales junto al río.',
+          status: 'Confirmado'
+        },
+        feria: {
+          title: 'Feria de Artesanos del Valle (Ejemplo)',
+          date: '09 de enero · 17:00 hs',
+          place: 'Plaza San Blas',
+          desc: 'Exposición y venta de tejidos, cerámica, dulces regionales y productos de emprendedores locales.',
+          status: 'Finalizado'
+        },
+        pena: {
+          title: 'Peña Folklórica de Verano (Ejemplo)',
+          date: '23 de enero · 20:30 hs',
+          place: 'Anfiteatro Los Robles',
+          desc: 'Noche de música tradicional, danzas folklóricas y patio de comidas típicas.',
+          status: 'En planificación'
+        },
+        senderismo: {
+          title: 'Caminata Cultural por Hualco (Ejemplo)',
+          date: '30 de enero · 08:30 hs',
+          place: 'Sitio Arqueológico de Hualco',
+          desc: 'Recorrido guiado con intérpretes locales y merienda regional.',
+          status: 'En planificación'
+        }
+      };
+      const ev = data[key];
+      if (!ev) return;
+      document.getElementById('active-event-title').textContent = ev.title;
+      document.getElementById('active-event-date').textContent = ev.date;
+      document.getElementById('active-event-place').textContent = ev.place;
+      document.getElementById('active-event-desc').textContent = ev.desc;
+      document.getElementById('active-event-badge').textContent = ev.status;
+      document.getElementById('event-status-select').value = ev.status;
+    }
+
+    function renderFairMap() {
+      const renderGroup = (codes, containerId, isFood) => {
+        const container = document.getElementById(containerId);
+        container.innerHTML = codes.map(code => {
+          const occupant = participants.find(p => p.espacio === code);
+          const isSelected = selectedSpace === code;
+          let classes = 'p-2.5 rounded border text-left transition-colors ';
+          if (occupant) {
+            classes += isFood
+              ? 'bg-light-secondary-container text-light-on-secondary-container border-light-secondary '
+              : 'bg-light-primary text-light-on-primary border-light-primary ';
+          } else {
+            classes += 'bg-light-surface-container text-light-on-surface border-light-outline-variant hover:bg-light-surface-container-high ';
+          }
+          if (isSelected) {
+            classes += 'ring-2 ring-light-tertiary ';
+          }
+          return `
+            <button type="button" onclick="inspectStall('${code}')" class="${classes}">
+              <div class="font-mono text-mono-sm font-semibold">${code}</div>
+              <div class="font-label text-label-sm truncate">${occupant ? occupant.nombre : 'Disponible'}</div>
+            </button>
+          `;
+        }).join('');
+      };
+      renderGroup(stallCodes.artesanos, 'map-artesanos', false);
+      renderGroup(stallCodes.gastronomia, 'map-gastronomia', true);
+    }
+
+    function inspectStall(code) {
+      selectedSpace = code;
+      const occupant = participants.find(p => p.espacio === code);
+      const sector = code.startsWith('A') ? 'Artesanos' : 'Gastronomía';
+      document.getElementById('stall-title').textContent = `Puesto ${code} — ${sector}`;
+      document.getElementById('stall-occupant').textContent = occupant
+        ? `Asignado a: ${occupant.nombre} (${occupant.estado})`
+        : 'Espacio disponible para asignar a un participante.';
+      renderFairMap();
+    }
+
+    function preselectSpace() {
+      document.getElementById('p-espacio').value = selectedSpace;
+      document.getElementById('p-tipo').value = selectedSpace.startsWith('G') ? 'Gastronómico' : 'Artesano';
+    }
+
+    function filterParticipants(tipo) {
+      participantFilter = tipo;
+      const tabs = {
+        todos: 'ptab-todos',
+        Artista: 'ptab-artista',
+        Artesano: 'ptab-artesano',
+        Gastronómico: 'ptab-gastronomico'
+      };
+      Object.entries(tabs).forEach(([k, id]) => {
+        const el = document.getElementById(id);
+        el.className = k === tipo
+          ? 'px-2.5 py-1 rounded font-label text-label-sm bg-light-primary text-light-on-primary'
+          : 'px-2.5 py-1 rounded font-label text-label-sm text-light-on-surface-variant';
+      });
+      renderParticipantsTable();
+    }
+
+    function confirmParticipant(id) {
+      const p = participants.find(item => item.id === id);
+      if (!p) return;
+      p.estado = 'Confirmado';
+      renderParticipantsTable();
+      renderFairMap();
+      showToast(`${p.nombre} confirmado`);
+    }
+
+    function renderParticipantsTable() {
+      const tbody = document.getElementById('participants-tbody');
+      const list = participants.filter(p => participantFilter === 'todos' || p.tipo === participantFilter);
+
+      tbody.innerHTML = list.map(p => `
+        <tr class="hover:bg-light-surface-container-low/60">
+          <td class="px-gutter-md py-3 font-medium text-light-on-surface">${p.nombre}</td>
+          <td class="px-gutter-md py-3">${p.tipo}</td>
+          <td class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant">${p.espacio}</td>
+          <td class="px-gutter-md py-3">
+            ${p.estado === 'Confirmado'
+              ? '<span class="inline-flex px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm">Confirmado</span>'
+              : '<span class="inline-flex px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Pendiente</span>'}
+          </td>
+          <td class="px-gutter-md py-3 text-right">
+            ${p.estado !== 'Confirmado'
+              ? `<button type="button" onclick="confirmParticipant(${p.id})" class="px-2.5 py-1 rounded bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container">Confirmar</button>`
+              : `<button type="button" onclick="inspectStall('${p.espacio.length <= 2 ? p.espacio : 'A1'}')" class="px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-sm hover:bg-light-surface-container">Ver espacio</button>`}
+          </td>
+        </tr>
+      `).join('');
+
+      // Actualizar KPIs dinámicos
+      document.getElementById('kpi-artistas').textContent = 6 + participants.filter(p => p.tipo === 'Artista').length;
+      document.getElementById('kpi-artesanos').textContent = 14 + participants.filter(p => p.tipo === 'Artesano').length;
+      document.getElementById('kpi-puestos').textContent = 12 + participants.filter(p => p.tipo === 'Gastronómico').length;
+      document.getElementById('kpi-participantes').textContent = 32 + participants.length;
+    }
+
+    document.getElementById('create-event-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('new-ev-name').value.trim();
+      const date = document.getElementById('new-ev-date').value.trim();
+      const place = document.getElementById('new-ev-place').value.trim();
+      const list = document.getElementById('event-list');
+      const li = document.createElement('li');
+      li.className = 'p-2.5 rounded-md bg-light-surface-container-low flex items-center justify-between gap-2';
+      li.innerHTML = `
+        <div>
+          <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">${name}</p>
+          <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">${date} · ${place}</p>
+        </div>
+        <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0">En planificación</span>
+      `;
+      list.prepend(li);
+      const prox = document.getElementById('kpi-proximos');
+      prox.textContent = Number(prox.textContent) + 1;
+      e.target.reset();
+      showToast('Evento agregado al calendario municipal (Demo)');
+    });
+
+    document.getElementById('participant-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const tipo = document.getElementById('p-tipo').value;
+      const nombre = document.getElementById('p-nombre').value.trim();
+      const espacio = document.getElementById('p-espacio').value;
+      const estado = document.getElementById('p-estado').value;
+
+      participants.unshift({ id: Date.now(), nombre, tipo, espacio, estado });
+      renderParticipantsTable();
+      renderFairMap();
+      e.target.reset();
+      showToast(`${nombre} inscripto en ${espacio}`);
+    });
+
+    renderFairMap();
+    renderParticipantsTable();
+    inspectStall('A1');
+  </script>
+
+
+</body></html>

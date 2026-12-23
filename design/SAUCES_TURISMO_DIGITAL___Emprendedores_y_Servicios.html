@@ -1,0 +1,781 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emprendedores y Servicios — SAUCES TURISMO DIGITAL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2fd4d256fd07d059===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'olive-brand': '#4A6345',
+        'terracotta-brand': '#B85D3B',
+        'river-brand': '#3B6E75',
+        'light-primary': '#334B2F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A6345',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#994626',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1A00',
+        'light-tertiary': '#144C53',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B7ECF3',
+        'light-on-tertiary-container': '#00363C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE1',
+        'light-surface-container-high': '#EFE7DB',
+        'light-surface-container-highest': '#E9E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#DFE4D9',
+        'light-on-surface-variant': '#434840',
+        'light-outline': '#747970',
+        'light-outline-variant': '#C3C8BE',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#B2CEAA',
+        'dark-primary': '#B2CEAA',
+        'dark-on-primary': '#1F361C',
+        'dark-primary-container': '#4A6345',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB59B',
+        'dark-on-secondary': '#5C1A00',
+        'dark-secondary-container': '#7E3113',
+        'dark-on-secondary-container': '#FFEDE8',
+        'dark-tertiary': '#9CCFD7',
+        'dark-on-tertiary': '#00363C',
+        'dark-tertiary-container': '#30646B',
+        'dark-on-tertiary-container': '#CDF8FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#16130C',
+        'dark-on-background': '#E9E2D5',
+        'dark-surface': '#16130C',
+        'dark-surface-dim': '#16130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A22',
+        'dark-surface-container-highest': '#38342C',
+        'dark-on-surface': '#E9E2D5',
+        'dark-surface-variant': '#434840',
+        'dark-on-surface-variant': '#C3C8BE',
+        'dark-outline': '#8D9289',
+        'dark-outline-variant': '#434840',
+        'dark-inverse-surface': '#E9E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#4C6547',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- ENCABEZADO (idéntico al portal principal) -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-3 flex items-center justify-between gap-gutter-sm">
+        <a href="../portal-inicio/PortalInicio.html" class="flex items-center gap-gutter-xs sm:gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsiAN3vrEGZbqBHPZhtXMXmx6W-uO8mD1LYEpw3qib7z37zcY5Zx_Kace2RHowdOBXYMJTbVcs3pOV40dU--p2IEy-OZ_53pz3XKNN5bxsK0CHSJfVK2eWuVtrUNmViLyf4A5aoNHO15LQUPzWaeOoXC5N0HJY9cDK_eRiGaFzGERZlyjwXwcrDEOAjU5YOwa9tkFCBwaaRKe47-w_Gn8fzfJXt8epS35MkyC68cNp9BEmdOKLCTEpXrfeV6bQ" alt="Logotipo Sauces Turismo Digital" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="d4db0f86c522afaa===../../images/logo_sauces_turismo.jpg">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-primary leading-tight" data-design-text-token="title-md">SAUCES</span>
+            <span class="font-label text-label-sm text-light-secondary tracking-tight sm:tracking-wide leading-tight" data-design-text-token="label-sm">TURISMO</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../portal-inicio/PortalInicio.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Inicio</a>
+          <a href="../portal-inicio/PortalInicio.html#atractivos" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Lugares para visitar</a>
+          <a href="#directorio" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Alojamientos</a>
+          <a href="#directorio" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Gastronomía</a>
+          <a href="#directorio" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-0.5" data-design-text-token="label-lg">Emprendedores</a>
+          <a href="../portal-inicio/PortalInicio.html#eventos" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Eventos</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm shrink-0">
+          <a href="../portal-inicio/PortalInicio.html#mapa" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-3.5 py-2 sm:py-2.5 rounded-md bg-light-secondary text-light-on-secondary hover:opacity-90 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-all duration-state-change">
+            <span class="hidden sm:inline-block material-symbols-outlined text-[18px]" aria-hidden="true">calendar_today</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Planificá tu visita</span>
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Abrir menú de navegación" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Menú móvil" hidden class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-md">
+        <ul class="flex flex-col gap-gutter-xs">
+          <li><a href="../portal-inicio/PortalInicio.html" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-md hover:bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Inicio <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span></a></li>
+          <li><a href="../portal-inicio/PortalInicio.html#atractivos" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-md hover:bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Lugares para visitar <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span></a></li>
+          <li><a href="#directorio" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-md hover:bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Alojamientos <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span></a></li>
+          <li><a href="#directorio" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-md hover:bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Gastronomía <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span></a></li>
+          <li><a href="#directorio" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-md bg-light-surface-container-lowest font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Emprendedores <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span></a></li>
+          <li><a href="../portal-inicio/PortalInicio.html#eventos" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-md hover:bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Eventos <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span></a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- CABECERA DEL MÓDULO -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-sm">
+          <span data-component-id="badge-info" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full bg-light-surface-variant text-light-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">storefront</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Consumo local · Perfiles de ejemplo</span>
+          </span>
+
+          <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+            Emprendedores y Servicios
+          </h1>
+
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            Conectá de forma directa con habitantes y comerciantes de San Blas de los Sauces. Todos los perfiles mostrados son ficticios a modo de demostración.
+          </p>
+        </div>
+      </section>
+
+      <!-- BUSCADOR Y FILTROS -->
+      <section id="directorio" class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-lg flex flex-col gap-gutter-md">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-end">
+          <!-- Buscador -->
+          <div class="md:col-span-7">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Buscar emprendimiento o servicio</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant text-[20px]" aria-hidden="true">search</span>
+                <input id="search-input" type="search" placeholder="Cabañas, empanadas, cerámica, guías..." class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant pl-11 pr-gutter-md py-3 font-body text-body-lg text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 transition-all duration-state-change">
+              </div>
+            </label>
+          </div>
+
+          <!-- Filtro por localidad -->
+          <div class="md:col-span-5">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Filtrar por localidad</span>
+              <select id="locality-filter" class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-3 font-body text-body-lg text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 transition-all duration-state-change">
+                <option value="todas">Todas las localidades</option>
+                <option value="San Blas">San Blas</option>
+                <option value="Andolucas">Andolucas</option>
+                <option value="Shaqui">Shaqui</option>
+                <option value="Suriyaco">Suriyaco</option>
+                <option value="Los Robles">Los Robles</option>
+                <option value="Cuipan">Cuipan</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- Filtros por categoría -->
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Categorías</span>
+          <div id="category-filters" class="flex flex-wrap gap-gutter-xs" role="group" aria-label="Filtrar por categoría">
+            <button type="button" data-category="todas" class="cat-chip px-3.5 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change">Todas</button>
+            <button type="button" data-category="Alojamientos" class="cat-chip px-3.5 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change">Alojamientos</button>
+            <button type="button" data-category="Gastronomía" class="cat-chip px-3.5 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change">Gastronomía</button>
+            <button type="button" data-category="Artesanías" class="cat-chip px-3.5 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change">Artesanías</button>
+            <button type="button" data-category="Productos regionales" class="cat-chip px-3.5 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change">Productos regionales</button>
+            <button type="button" data-category="Transporte" class="cat-chip px-3.5 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change">Transporte</button>
+            <button type="button" data-category="Guías turísticos" class="cat-chip px-3.5 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change">Guías turísticos</button>
+            <button type="button" data-category="Servicios generales" class="cat-chip px-3.5 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change">Servicios generales</button>
+          </div>
+        </div>
+
+        <!-- Contador de resultados -->
+        <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+          <p id="results-count" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Mostrando 7 perfiles de ejemplo</p>
+          <button id="clear-filters-btn" type="button" onclick="resetFilters()" hidden class="font-label text-label-sm text-light-secondary hover:underline">Limpiar filtros</button>
+        </div>
+
+        <!-- GRILLA DE EMPRENDIMIENTOS (7 perfiles de ejemplo cubriendo todas las categorías) -->
+        <div id="cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch pt-2">
+
+          <!-- 1. Alojamientos -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Alojamientos" data-locality="Andolucas" data-search="cabanas el algarrobo alojamiento andolucas descanso familia" class="emp-card h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="aspect-video w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpL2zRrrLnHK3KKaUBcuYFJd0W7ksegHOcR5H0puHJOhtNbzfOYonI44oqjp6jqQ-WIddzIP7Zez_283JuholAQJQ4PCoV6ShR1gWyY3xdEwZ5hTblMvdU3a018Q2VmRRP5kqw3cAfdmKFArvvk-pYDeWmQnjmlXPfoDSc5d-8Yr_Lryk2I6FAj74Fdl54z5eMGzrONpONNp4TeeVOY5HixkEDqlpanGs8VokVrH_nrWZN5yw_SREz1jI" alt="Cabañas de piedra y adobe rodeadas de sauces" class="w-full h-full object-cover" data-stitch-original-src="b250cd1e6749a23d===../../images/emp_alojamiento.jpg">
+              </div>
+              <header class="px-gutter-lg pt-gutter-lg pb-gutter-sm">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Alojamientos</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Ejemplo</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Cabañas El Algarrobo</h2>
+              </header>
+              <div class="px-gutter-lg pb-gutter-md flex flex-col gap-gutter-sm">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Cabañas familiares equipadas con cocina, cochera cubierta y jardín sombreado cerca del balneario.
+                </p>
+                <div class="flex flex-col gap-1.5 pt-2 border-t border-light-outline-variant text-light-on-surface-variant">
+                  <div class="flex items-start gap-2 font-body text-body-md" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                    <span>Camino al Balneario s/n, Andolucas</span>
+                  </div>
+                  <div class="flex items-center gap-2 font-body text-body-md tabular-nums" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">call</span>
+                    <span>(0380) 449-0101 (Ejemplo)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-xs">
+              <a href="https://wa.me/5493804000101" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Consultar por WhatsApp</span>
+              </a>
+              <button type="button" onclick="openMapModal(&#39;Cabañas El Algarrobo (Ejemplo)&#39;, &#39;Camino al Balneario s/n, Andolucas&#39;, &#39;Alojamientos&#39;)" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-primary hover:bg-light-surface-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">map</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Ver ubicación en el mapa</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 2. Gastronomía -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Gastronomía" data-locality="San Blas" data-search="comedor dona clara gastronomia empanadas cabrito san blas" class="emp-card h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="aspect-video w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5ivsrl1Q88JsA-SpFlbyjr5YAf9EXwTNlvSn9QpDytwipEwvTpkdVXLg1rfWNSzaq8JD72hxi5B0FzrvdZ76ChNQIsttb4p7YF6mJyzd1F80Z0qR31Yqip_ntqPrq6rU3D9v_jAgZW2rJZIQPeUCtvUE1PVdnhjukfwuBfIzgPrL85r-Zva0WC3tq8dMYbKlW9Opxt-r6KKwmdhikFlkgyZcDyuHnexhPXaXNvFWszNbJslnzsr-nPUw" alt="Empanadas riojanas y platos regionales caseros" class="w-full h-full object-cover" data-stitch-original-src="921f30743419f5c7===../../images/emp_gastronomia.jpg">
+              </div>
+              <header class="px-gutter-lg pt-gutter-lg pb-gutter-sm">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Gastronomía</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Ejemplo</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Comedor Doña Clara</h2>
+              </header>
+              <div class="px-gutter-lg pb-gutter-md flex flex-col gap-gutter-sm">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Cocina regional al horno de barro: empanadas cortadas a cuchillo, locro y cabrito asado.
+                </p>
+                <div class="flex flex-col gap-1.5 pt-2 border-t border-light-outline-variant text-light-on-surface-variant">
+                  <div class="flex items-start gap-2 font-body text-body-md" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                    <span>Av. San Martín 240, San Blas</span>
+                  </div>
+                  <div class="flex items-center gap-2 font-body text-body-md tabular-nums" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">call</span>
+                    <span>(0380) 449-0102 (Ejemplo)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-xs">
+              <a href="https://wa.me/5493804000102" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Consultar por WhatsApp</span>
+              </a>
+              <button type="button" onclick="openMapModal(&#39;Comedor Doña Clara (Ejemplo)&#39;, &#39;Av. San Martín 240, San Blas&#39;, &#39;Gastronomía&#39;)" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-primary hover:bg-light-surface-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">map</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Ver ubicación en el mapa</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 3. Artesanías -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Artesanías" data-locality="Shaqui" data-search="taller ceramica del valle artesanias arcilla tejidos shaqui" class="emp-card h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="aspect-video w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQpNWK5MkSSGGUTFxZi2OVdKegccKqn_IS4gdMA9MsVr6Pu-WGTNBlUwLGF493mjoOnE4voEnV_EW0tQJQVnQj3sqqcE_wHlKGu6GbghszxRsY3WckALGyQohXPtHI4KOB2m9jjuCYhpU4mYr9atBBTBRe2FmNawkMvwAc0D01wpRUn1qgRiblTiHkCXnt51xevMbBKhUq4QRAKMQZ0DDo_wuSZNCmM2tlLQhU-5hjxlh6iWREh9DK4w" alt="Piezas de cerámica artesanal y tejidos en telar" class="w-full h-full object-cover" data-stitch-original-src="fb81b12029cd0c7d===../../images/emp_artesanias.jpg">
+              </div>
+              <header class="px-gutter-lg pt-gutter-lg pb-gutter-sm">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Artesanías</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Ejemplo</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Taller Cerámica del Valle</h2>
+              </header>
+              <div class="px-gutter-lg pb-gutter-md flex flex-col gap-gutter-sm">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Piezas únicas en arcilla roja local y tejidos en telar criollo con tintes naturales.
+                </p>
+                <div class="flex flex-col gap-1.5 pt-2 border-t border-light-outline-variant text-light-on-surface-variant">
+                  <div class="flex items-start gap-2 font-body text-body-md" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                    <span>Calle Los Sauces 85, Shaqui</span>
+                  </div>
+                  <div class="flex items-center gap-2 font-body text-body-md tabular-nums" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">call</span>
+                    <span>(0380) 449-0103 (Ejemplo)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-xs">
+              <a href="https://wa.me/5493804000103" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Consultar por WhatsApp</span>
+              </a>
+              <button type="button" onclick="openMapModal(&#39;Taller Cerámica del Valle (Ejemplo)&#39;, &#39;Calle Los Sauces 85, Shaqui&#39;, &#39;Artesanías&#39;)" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-primary hover:bg-light-surface-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">map</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Ver ubicación en el mapa</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 4. Productos regionales -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Productos regionales" data-locality="Suriyaco" data-search="regionales la acequia aceitunas nueces dulces aceite oliva suriyaco" class="emp-card h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="aspect-video w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGpO36FPciJTDP0QoopeUlxlKGXrOyKLmNPa0AfQsBvE5tTULL_6fne9pQOCeth9p22QvyFGOaEuTBA8mbZ-ffMo-PDpeyIc1bHxQV33IouLCuOfxYq3KDYlkE4oYAoPC1bufGUbGeaL849a1RyN3AVZeWxyqGcXRp_HL0q72qEg6iCHlHaU5ACIybsong8aHM6GnosRI_NiXNs1U4cMZtTSVfzGd_U1mpxi6leKG1KvwkJQ3unuNQ" alt="Frascos de aceitunas, nueces y dulces regionales" class="w-full h-full object-cover" data-stitch-original-src="c8596e4c9674136c===../../images/emp_regionales.jpg">
+              </div>
+              <header class="px-gutter-lg pt-gutter-lg pb-gutter-sm">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Productos regionales</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Ejemplo</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Regionales La Acequia</h2>
+              </header>
+              <div class="px-gutter-lg pb-gutter-md flex flex-col gap-gutter-sm">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Aceitunas de mesa, aceite de oliva, nueces peladas y dulces caseros de membrillo y cayote.
+                </p>
+                <div class="flex flex-col gap-1.5 pt-2 border-t border-light-outline-variant text-light-on-surface-variant">
+                  <div class="flex items-start gap-2 font-body text-body-md" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                    <span>Ruta Nacional 40 Km 3992, Suriyaco</span>
+                  </div>
+                  <div class="flex items-center gap-2 font-body text-body-md tabular-nums" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">call</span>
+                    <span>(0380) 449-0104 (Ejemplo)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-xs">
+              <a href="https://wa.me/5493804000104" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Consultar por WhatsApp</span>
+              </a>
+              <button type="button" onclick="openMapModal(&#39;Regionales La Acequia (Ejemplo)&#39;, &#39;Ruta Nacional 40 Km 3992, Suriyaco&#39;, &#39;Productos regionales&#39;)" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-primary hover:bg-light-surface-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">map</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Ver ubicación en el mapa</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 5. Guías turísticos -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Guías turísticos" data-locality="Cuipan" data-search="senderos sauces guias turisticos trekking hualco cola de la novia cuipan" class="emp-card h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="aspect-video w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAW9d-Di-sr3cTkzGBtZPXEof6G-zckYL8n7MRipp3eW4mOu2Y-MXG8MdhTYNL_jRPQAX5vUzbH6tU4qx_PNV_ql3i7He3siz-Ly3KZfwVwvtIOE-P5UyhyaOHESeyTQkIqSDjzNyQKMblxTpnPGcT6sq5WbcpEumKYX9yT_L6hXUGrfyVRHriUccGllkxxWJ2jEcmg4QEYnQTRgWYSpxCRznuW98eByvkJdOjf5HW6oPN_E0TsUSnshURiZw" alt="Guía local de senderismo en las sierras riojanas" class="w-full h-full object-cover" data-stitch-original-src="93af4c12c15935e9===../../images/emp_guia_senderos.jpg">
+              </div>
+              <header class="px-gutter-lg pt-gutter-lg pb-gutter-sm">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="font-label text-label-sm text-light-tertiary uppercase tracking-wider" data-design-text-token="label-sm">Guías turísticos</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Ejemplo</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Senderos del Sauce (Guías)</h2>
+              </header>
+              <div class="px-gutter-lg pb-gutter-md flex flex-col gap-gutter-sm">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Caminatas guiadas por quebradas, interpretación arqueológica en Hualco y ascensos seguros.
+                </p>
+                <div class="flex flex-col gap-1.5 pt-2 border-t border-light-outline-variant text-light-on-surface-variant">
+                  <div class="flex items-start gap-2 font-body text-body-md" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                    <span>Plaza de Cuipan s/n, Cuipan</span>
+                  </div>
+                  <div class="flex items-center gap-2 font-body text-body-md tabular-nums" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">call</span>
+                    <span>(0380) 449-0105 (Ejemplo)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-xs">
+              <a href="https://wa.me/5493804000105" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Consultar por WhatsApp</span>
+              </a>
+              <button type="button" onclick="openMapModal(&#39;Senderos del Sauce (Ejemplo)&#39;, &#39;Plaza de Cuipan s/n, Cuipan&#39;, &#39;Guías turísticos&#39;)" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-primary hover:bg-light-surface-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">map</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Ver ubicación en el mapa</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 6. Transporte -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Transporte" data-locality="Los Robles" data-search="traslados ruta 40 transporte remis camioneta los robles" class="emp-card h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="aspect-video w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdzQVAx8LISAe8pw8RX-RdZXFIQ_Sn3qlJ_TqtVCPOJe5A9W4FicZSfOUZCU-3jWd4dj-9VRtKYRiZTkxpY450lKBCdALjZFOlC2UYkq_3q6EXYg-xI8gYL_ramFNwmnBKPvQoSyLedKxyU8bDTi8mHg1OtnVFL1pnksGm8YKPD8ZddDPOPFDWJMj32g-7QeoiOmZCNWFr3ss5paRbAhVG4qTiaRXYXPS7vIJBeDcL5DOUZQg861Qo0fM" alt="Cartel KM 4000 sobre la Ruta Nacional 40" class="w-full h-full object-cover" data-stitch-original-src="dd6b817e9508ae11===../../uploads/20251216163409_la-rioja-km-40-cbd9c3.jpg">
+              </div>
+              <header class="px-gutter-lg pt-gutter-lg pb-gutter-sm">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="font-label text-label-sm text-light-tertiary uppercase tracking-wider" data-design-text-token="label-sm">Transporte</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Ejemplo</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Traslados Valle Norte</h2>
+              </header>
+              <div class="px-gutter-lg pb-gutter-md flex flex-col gap-gutter-sm">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Remises y traslados programados entre localidades del departamento y circuitos turísticos.
+                </p>
+                <div class="flex flex-col gap-1.5 pt-2 border-t border-light-outline-variant text-light-on-surface-variant">
+                  <div class="flex items-start gap-2 font-body text-body-md" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                    <span>Terminal de Los Robles, Los Robles</span>
+                  </div>
+                  <div class="flex items-center gap-2 font-body text-body-md tabular-nums" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">call</span>
+                    <span>(0380) 449-0106 (Ejemplo)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-xs">
+              <a href="https://wa.me/5493804000106" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Consultar por WhatsApp</span>
+              </a>
+              <button type="button" onclick="openMapModal(&#39;Traslados Valle Norte (Ejemplo)&#39;, &#39;Terminal de Los Robles, Los Robles&#39;, &#39;Transporte&#39;)" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-primary hover:bg-light-surface-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">map</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Ver ubicación en el mapa</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 7. Servicios generales -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Servicios generales" data-locality="San Blas" data-search="gomeria mecanica el cruce servicios generales auxilio san blas" class="emp-card h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="aspect-video w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQqxJPRlHS54RSef8O5ODcdWVzVu-_UtdYUBdFFVV0dqXVHapLGRkeRfqikzple4El_89FdIo2x9oELBwQRDuA-Lptg1O4zTCiE1IOHVoXGQjfPq8PKcK5djnc4ETl233QYVAGAutQLQDlz2Qa54ET2IrA-5xF0rJoZAkjEqaO56dlx8-trMGSqo_OyapCI-hnsBSKDBMZw_5iPl-CneySlcxaw1xQJWGlcABgybPqXoYvNphhBXIy7rmFpyO_" alt="Entorno de San Blas de los Sauces" class="w-full h-full object-cover" data-stitch-original-src="c56ed9c8888a551e===../../images/san_blas_rio_paisaje.jpg">
+              </div>
+              <header class="px-gutter-lg pt-gutter-lg pb-gutter-sm">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="font-label text-label-sm text-light-tertiary uppercase tracking-wider" data-design-text-token="label-sm">Servicios generales</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Ejemplo</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Gomería y Auxilio El Cruce</h2>
+              </header>
+              <div class="px-gutter-lg pb-gutter-md flex flex-col gap-gutter-sm">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Reparación de neumáticos, balanceo básico y asistencia en ruta para viajeros y motociclistas.
+                </p>
+                <div class="flex flex-col gap-1.5 pt-2 border-t border-light-outline-variant text-light-on-surface-variant">
+                  <div class="flex items-start gap-2 font-body text-body-md" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                    <span>Ruta Nacional 40 y Acceso Sur, San Blas</span>
+                  </div>
+                  <div class="flex items-center gap-2 font-body text-body-md tabular-nums" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">call</span>
+                    <span>(0380) 449-0107 (Ejemplo)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-xs">
+              <a href="https://wa.me/5493804000107" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Consultar por WhatsApp</span>
+              </a>
+              <button type="button" onclick="openMapModal(&#39;Gomería y Auxilio El Cruce (Ejemplo)&#39;, &#39;Ruta Nacional 40 y Acceso Sur, San Blas&#39;, &#39;Servicios generales&#39;)" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-primary hover:bg-light-surface-container transition-all duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">map</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Ver ubicación en el mapa</span>
+              </button>
+            </footer>
+          </article>
+
+        </div>
+
+        <!-- Estado vacío cuando no hay coincidencias -->
+        <div id="empty-state" hidden class="bg-light-surface-container-low rounded-lg border border-light-outline-variant p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[36px] text-light-on-surface-variant" aria-hidden="true">search_off</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">No encontramos emprendimientos con esos filtros</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Probá borrando la búsqueda o eligiendo otra localidad.</p>
+          <button type="button" onclick="resetFilters()" class="mt-2 px-gutter-lg py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">Ver todos los perfiles</button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- MODAL DE UBICACIÓN EN EL MAPA -->
+    <div id="map-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-emp-title" class="fixed inset-0 z-50 bg-light-inverse-surface/60 flex items-center justify-center p-gutter-md">
+      <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant max-w-md w-full p-gutter-lg flex flex-col gap-gutter-md shadow-lg">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <span id="modal-emp-cat" class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Categoría</span>
+            <h3 id="modal-emp-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Nombre</h3>
+          </div>
+          <button type="button" onclick="closeMapModal()" aria-label="Cerrar mapa" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="relative rounded-md bg-light-surface-container-low border border-light-outline-variant overflow-hidden min-h-[180px]">
+          <svg viewBox="0 0 400 180" class="w-full h-full block" aria-hidden="true">
+            <rect width="400" height="180" fill="#FAF3E6"></rect>
+            <path d="M0 45 L80 15 L180 40 L290 12 L400 38 L400 0 L0 0 Z" fill="#EFE7DB"></path>
+            <path d="M20 150 Q 140 120, 240 110 T 380 65" fill="none" stroke="#B7ECF3" stroke-width="8" stroke-linecap="round"></path>
+            <path d="M25 165 Q 150 135, 250 95 T 380 50" fill="none" stroke="#C3C8BE" stroke-width="3" stroke-dasharray="6 5"></path>
+          </svg>
+          <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary shadow-sm font-label text-label-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+            <span>Ubicación de ejemplo</span>
+          </div>
+        </div>
+
+        <p id="modal-emp-addr" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Dirección</p>
+
+        <button type="button" onclick="closeMapModal()" class="w-full py-3 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">Cerrar</button>
+      </div>
+    </div>
+
+    <!-- PIE DE PÁGINA (idéntico al portal principal) -->
+    <footer id="contacto" class="bg-light-inverse-surface text-light-inverse-on-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl pb-gutter-xl border-b border-light-outline/40">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsiAN3vrEGZbqBHPZhtXMXmx6W-uO8mD1LYEpw3qib7z37zcY5Zx_Kace2RHowdOBXYMJTbVcs3pOV40dU--p2IEy-OZ_53pz3XKNN5bxsK0CHSJfVK2eWuVtrUNmViLyf4A5aoNHO15LQUPzWaeOoXC5N0HJY9cDK_eRiGaFzGERZlyjwXwcrDEOAjU5YOwa9tkFCBwaaRKe47-w_Gn8fzfJXt8epS35MkyC68cNp9BEmdOKLCTEpXrfeV6bQ" alt="Logotipo Sauces Turismo Digital" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="d4db0f86c522afaa===../../images/logo_sauces_turismo.jpg">
+              <div>
+                <p class="font-headline text-title-md text-light-inverse-on-surface" data-design-text-token="title-md">SAUCES TURISMO DIGITAL</p>
+                <p class="font-label text-label-sm text-light-inverse-primary" data-design-text-token="label-sm">Municipalidad de San Blas de los Sauces</p>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-light-inverse-on-surface/80 text-pretty" data-design-text-token="body-md">
+              Dirección de Turismo Municipal · Información oficial para visitantes, prestadores y comunidad del departamento.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-light-inverse-on-surface" data-design-text-token="title-md">Contacto y teléfonos útiles (Demo)</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-light-inverse-on-surface/85">
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md">Av. San Martín s/n, San Blas de los Sauces, La Rioja</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">call</span>
+                <span class="tabular-nums" data-design-text-token="body-md">Informes Turísticos: (0380) 449-0000 (demo)</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">local_hospital</span>
+                <span class="tabular-nums" data-design-text-token="body-md">Emergencias / Hospital: 107 · Policía: 101</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-light-inverse-on-surface" data-design-text-token="title-md">Atención al visitante</h3>
+            <p class="font-body text-body-md text-light-inverse-on-surface/80" data-design-text-token="body-md">
+              Todos los días de 08:00 a 20:00 hs (horario demostrativo).
+            </p>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-light-inverse-on-surface/70">
+          <p class="font-label text-label-sm" data-design-text-token="label-sm">© 2026 SAUCES TURISMO DIGITAL · Municipalidad de San Blas de los Sauces, La Rioja.</p>
+          <p class="font-label text-label-sm" data-design-text-token="label-sm">Perfiles ficticios de demostración</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      var icon = document.getElementById('mobile-menu-icon');
+
+      if (toggle && drawer && icon) {
+        toggle.addEventListener('click', function () {
+          var isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            toggle.setAttribute('aria-expanded', 'true');
+            icon.textContent = 'close';
+          } else {
+            drawer.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+            icon.textContent = 'menu';
+          }
+        });
+      }
+
+      var activeCategory = 'todas';
+      var searchInput = document.getElementById('search-input');
+      var localityFilter = document.getElementById('locality-filter');
+      var cards = document.querySelectorAll('.emp-card');
+      var resultsCount = document.getElementById('results-count');
+      var emptyState = document.getElementById('empty-state');
+      var clearBtn = document.getElementById('clear-filters-btn');
+      var catChips = document.querySelectorAll('.cat-chip');
+
+      function applyFilters() {
+        var query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        var locality = localityFilter ? localityFilter.value : 'todas';
+        var visible = 0;
+
+        cards.forEach(function (card) {
+          var cat = card.getAttribute('data-category');
+          var loc = card.getAttribute('data-locality');
+          var text = (card.getAttribute('data-search') + ' ' + card.textContent).toLowerCase();
+
+          var matchCat = (activeCategory === 'todas' || cat === activeCategory);
+          var matchLoc = (locality === 'todas' || loc === locality);
+          var matchQuery = (!query || text.indexOf(query) !== -1);
+
+          if (matchCat && matchLoc && matchQuery) {
+            card.removeAttribute('hidden');
+            visible++;
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+
+        if (resultsCount) {
+          resultsCount.textContent = visible === 1
+            ? 'Mostrando 1 perfil de ejemplo'
+            : 'Mostrando ' + visible + ' perfiles de ejemplo';
+        }
+        if (emptyState) {
+          if (visible === 0) emptyState.removeAttribute('hidden');
+          else emptyState.setAttribute('hidden', '');
+        }
+        if (clearBtn) {
+          if (activeCategory !== 'todas' || locality !== 'todas' || query !== '') clearBtn.removeAttribute('hidden');
+          else clearBtn.setAttribute('hidden', '');
+        }
+      }
+
+      catChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeCategory = chip.getAttribute('data-category');
+          catChips.forEach(function (c) {
+            c.classList.remove('bg-light-primary', 'text-light-on-primary');
+            c.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          });
+          chip.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          chip.classList.add('bg-light-primary', 'text-light-on-primary');
+          applyFilters();
+        });
+      });
+
+      if (searchInput) searchInput.addEventListener('input', applyFilters);
+      if (localityFilter) localityFilter.addEventListener('change', applyFilters);
+
+      window.resetFilters = function () {
+        activeCategory = 'todas';
+        if (searchInput) searchInput.value = '';
+        if (localityFilter) localityFilter.value = 'todas';
+        catChips.forEach(function (c) {
+          if (c.getAttribute('data-category') === 'todas') {
+            c.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+            c.classList.add('bg-light-primary', 'text-light-on-primary');
+          } else {
+            c.classList.remove('bg-light-primary', 'text-light-on-primary');
+            c.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          }
+        });
+        applyFilters();
+      };
+
+      window.openMapModal = function (title, address, category) {
+        document.getElementById('modal-emp-title').textContent = title;
+        document.getElementById('modal-emp-addr').textContent = address;
+        document.getElementById('modal-emp-cat').textContent = category;
+        document.getElementById('map-modal').removeAttribute('hidden');
+      };
+
+      window.closeMapModal = function () {
+        document.getElementById('map-modal').setAttribute('hidden', '');
+      };
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Sauces Turismo Digital",
+  "description": "Plataforma oficial y panel municipal de turismo digital de San Blas de los Sauces, La Rioja. Atractivos, emprendedores, eventos, reclamos, estadísticas y asistente virtual Sauces te guía.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

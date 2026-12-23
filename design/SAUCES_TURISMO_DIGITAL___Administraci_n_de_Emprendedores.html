@@ -1,0 +1,859 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administración de Emprendedores — SAUCES TURISMO DIGITAL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2fd4d256fd07d059===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'olive-brand': '#4A6345',
+        'terracotta-brand': '#B85D3B',
+        'river-brand': '#3B6E75',
+        'light-primary': '#334B2F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A6345',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#994626',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1A00',
+        'light-tertiary': '#144C53',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B7ECF3',
+        'light-on-tertiary-container': '#00363C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE1',
+        'light-surface-container-high': '#EFE7DB',
+        'light-surface-container-highest': '#E9E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#DFE4D9',
+        'light-on-surface-variant': '#434840',
+        'light-outline': '#747970',
+        'light-outline-variant': '#C3C8BE',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#B2CEAA',
+        'dark-primary': '#B2CEAA',
+        'dark-on-primary': '#1F361C',
+        'dark-primary-container': '#4A6345',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB59B',
+        'dark-on-secondary': '#5C1A00',
+        'dark-secondary-container': '#7E3113',
+        'dark-on-secondary-container': '#FFEDE8',
+        'dark-tertiary': '#9CCFD7',
+        'dark-on-tertiary': '#00363C',
+        'dark-tertiary-container': '#30646B',
+        'dark-on-tertiary-container': '#CDF8FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#16130C',
+        'dark-on-background': '#E9E2D5',
+        'dark-surface': '#16130C',
+        'dark-surface-dim': '#16130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A22',
+        'dark-surface-container-highest': '#38342C',
+        'dark-on-surface': '#E9E2D5',
+        'dark-surface-variant': '#434840',
+        'dark-on-surface-variant': '#C3C8BE',
+        'dark-outline': '#8D9289',
+        'dark-outline-variant': '#434840',
+        'dark-inverse-surface': '#E9E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#4C6547',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+
+    <!-- BARRA LATERAL IZQUIERDA (idéntica al Panel Municipal) -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant flex flex-col justify-between">
+      <div>
+        <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsiAN3vrEGZbqBHPZhtXMXmx6W-uO8mD1LYEpw3qib7z37zcY5Zx_Kace2RHowdOBXYMJTbVcs3pOV40dU--p2IEy-OZ_53pz3XKNN5bxsK0CHSJfVK2eWuVtrUNmViLyf4A5aoNHO15LQUPzWaeOoXC5N0HJY9cDK_eRiGaFzGERZlyjwXwcrDEOAjU5YOwa9tkFCBwaaRKe47-w_Gn8fzfJXt8epS35MkyC68cNp9BEmdOKLCTEpXrfeV6bQ" alt="Logotipo Sauces Turismo Digital" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="d4db0f86c522afaa===../../images/logo_sauces_turismo.jpg">
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-light-primary leading-tight truncate" data-design-text-token="title-md">SAUCES</span>
+            <span class="font-label text-label-sm text-light-secondary leading-tight truncate" data-design-text-token="label-sm">Gestión Municipal</span>
+          </div>
+        </div>
+
+        <nav aria-label="Menú de administración" class="p-gutter-sm flex flex-col gap-1">
+          <a href="../admin-panel/AdminPanel.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">dashboard</span>
+            <span>Inicio</span>
+          </a>
+          <a href="../admin-estadisticas/AdminEstadisticas.html#mapa-atractivos" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">landscape</span>
+            <span>Atractivos turísticos</span>
+          </a>
+          <a href="../admin-galeria/AdminGaleria.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">photo_library</span>
+            <span>Galería de atractivos</span>
+          </a>
+          <a href="../admin-camping-detalle/AdminCampingDetalle.html#registro-visitante" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">groups</span>
+            <span>Visitantes</span>
+          </a>
+          <a href="../admin-campings/AdminCampings.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">camping</span>
+            <span>Campings y balnearios</span>
+          </a>
+          <a href="#tabla-emprendedores" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">storefront</span>
+            <span>Emprendedores</span>
+          </a>
+          <a href="#tabla-emprendedores" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">hotel</span>
+            <span>Alojamientos</span>
+          </a>
+          <a href="../admin-eventos/AdminEventos.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">event</span>
+            <span>Eventos</span>
+          </a>
+          <a href="../admin-reclamos/AdminReclamos.html" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">build</span>
+              <span>Reclamos y mantenimiento</span>
+            </span>
+            <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">5</span>
+          </a>
+          <a href="../admin-estadisticas/AdminEstadisticas.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">bar_chart</span>
+            <span>Estadísticas</span>
+          </a>
+          <a href="../admin-asistente/AdminAsistente.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">smart_toy</span>
+            <span>Asistente virtual</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-light-outline-variant">
+        <a href="../portal-inicio/PortalInicio.html" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change" data-design-text-token="label-sm">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+          <span>Ver portal público</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- ENCABEZADO SUPERIOR -->
+      <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl py-3.5 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <h1 class="font-headline text-title-lg text-light-on-surface leading-tight" data-design-text-token="title-lg">Administración de Emprendedores</h1>
+              <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" class="inline-flex shrink-0 items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Datos de demostración</span>
+              </span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Registro, revisión y publicación de comercios en el portal turístico</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <a href="#registro-emprendedor" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg whitespace-nowrap shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_business</span>
+            <span data-design-text-token="label-lg">Registrar nuevo emprendedor</span>
+          </a>
+
+          <div class="flex items-center gap-gutter-sm pl-gutter-md border-l border-light-outline-variant shrink-0">
+            <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md shrink-0">
+              LM
+            </div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-lg text-light-on-surface leading-tight" data-design-text-token="label-lg">Laura Morales</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant leading-tight" data-design-text-token="label-sm">Oficina de Turismo</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- AVISO FLOTANTE -->
+      <div id="action-toast" hidden role="status" class="fixed bottom-6 right-6 z-50 px-4 py-3 rounded-md bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg shadow-lg flex items-center gap-2">
+        <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">check_circle</span>
+        <span id="action-toast-text">Cambios guardados en modo demostración</span>
+      </div>
+
+      <!-- CONTENIDO PRINCIPAL -->
+      <main class="flex-1 p-gutter-xl pb-24 flex flex-col gap-gutter-xl max-w-[1280px] w-full">
+
+        <!-- 4 TARJETAS DE RESUMEN SOLICITADAS -->
+        <section aria-label="Resumen de emprendedores" class="grid grid-cols-4 gap-gutter-md">
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Total de emprendedores</span>
+              <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">storefront</span>
+            </div>
+            <span id="kpi-total" class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">48</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Registrados en el sistema (Demo)</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Pendientes de revisión</span>
+              <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">pending_actions</span>
+            </div>
+            <span id="kpi-pendientes" class="font-headline text-headline-md text-light-secondary tabular-nums" data-design-text-token="headline-md">2</span>
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Requieren aprobación municipal</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Emprendimientos habilitados</span>
+              <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">verified</span>
+            </div>
+            <span id="kpi-habilitados" class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">44</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Visibles en el portal público</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Categorías comerciales</span>
+              <span class="material-symbols-outlined text-[20px] text-light-tertiary" aria-hidden="true">category</span>
+            </div>
+            <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">7</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Rubros turísticos habilitados</span>
+          </article>
+        </section>
+
+        <!-- TABLA DE EMPRENDEDORES -->
+        <section id="tabla-emprendedores" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden">
+          <div class="p-gutter-lg border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Listado de emprendedores y comercios</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Revisá solicitudes, actualizá datos o consultá el historial de cada registro (Datos de demostración)</p>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+              <!-- Filtro rápido de estado -->
+              <div class="inline-flex rounded-md bg-light-surface-container-low p-1 border border-light-outline-variant" role="tablist" aria-label="Filtrar por estado">
+                <button type="button" onclick="filterStatus(&#39;todos&#39;)" id="tab-todos" class="px-3 py-1.5 rounded font-label text-label-sm bg-light-primary text-light-on-primary">Todos</button>
+                <button type="button" onclick="filterStatus(&#39;Pendiente&#39;)" id="tab-pendiente" class="px-3 py-1.5 rounded font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface">Pendientes</button>
+                <button type="button" onclick="filterStatus(&#39;Habilitado&#39;)" id="tab-habilitado" class="px-3 py-1.5 rounded font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface">Habilitados</button>
+              </div>
+
+              <!-- Buscador -->
+              <div class="relative">
+                <span class="material-symbols-outlined text-[18px] text-light-outline absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+                <input id="table-search" type="search" placeholder="Buscar emprendimiento..." oninput="renderTable()" class="pl-9 pr-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary w-56">
+              </div>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Nombre del emprendimiento</th>
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Titular o responsable</th>
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Categoría</th>
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Localidad</th>
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Teléfono</th>
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Estado del registro</th>
+                  <th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant text-right" data-design-text-token="label-sm">Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="entrepreneurs-tbody" class="divide-y divide-light-outline-variant font-body text-body-md">
+                <!-- Se completa dinámicamente con datos de demostración -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- FORMULARIO DE REGISTRO + VISTA PREVIA EN EL PORTAL PÚBLICO + HISTORIAL -->
+        <section id="registro-emprendedor" class="grid grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Columna izquierda: Formulario de registro / modificación -->
+          <article class="col-span-7 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-start justify-between gap-2 border-b border-light-outline-variant pb-gutter-md">
+              <div>
+                <h2 id="form-heading" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Registrar nuevo emprendedor</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Completá los datos del comercio o servicio. La vista previa se actualiza en tiempo real.</p>
+              </div>
+              <button type="button" onclick="resetForm()" class="px-3 py-1.5 rounded-md border border-light-outline-variant bg-light-surface-container-low font-label text-label-sm text-light-on-surface-variant hover:bg-light-surface-container shrink-0" data-design-text-token="label-sm">
+                Limpiar formulario
+              </button>
+            </div>
+
+            <form id="entrepreneur-form" class="grid grid-cols-2 gap-gutter-md">
+              <input type="hidden" id="edit-id" value>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Nombre del emprendimiento</span>
+                <input id="field-nombre" type="text" required value="Sabores de los Sauces (Ejemplo)" oninput="updatePreview()" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Titular o responsable</span>
+                <input id="field-titular" type="text" required value="Responsable de ejemplo A" oninput="updatePreview()" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Categoría comercial</span>
+                <select id="field-categoria" onchange="updatePreview()" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                  <option value="Gastronomía">Gastronomía</option>
+                  <option value="Alojamientos">Alojamientos</option>
+                  <option value="Artesanías">Artesanías</option>
+                  <option value="Productos regionales">Productos regionales</option>
+                  <option value="Transporte">Transporte</option>
+                  <option value="Guías turísticos">Guías turísticos</option>
+                  <option value="Servicios generales">Servicios generales</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Localidad</span>
+                <select id="field-localidad" onchange="updatePreview()" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                  <option value="San Blas">San Blas</option>
+                  <option value="Andolucas">Andolucas</option>
+                  <option value="Shaqui">Shaqui</option>
+                  <option value="Los Robles">Los Robles</option>
+                  <option value="Cuipan">Cuipan</option>
+                  <option value="Alpasinche">Alpasinche</option>
+                  <option value="Suriyaco">Suriyaco</option>
+                </select>
+              </label>
+
+              <label class="col-span-2 flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Descripción para el portal turístico</span>
+                <textarea id="field-descripcion" rows="2" oninput="updatePreview()" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">Comidas regionales al horno de barro, empanadas riojanas y dulces caseros elaborados en el valle.</textarea>
+              </label>
+
+              <!-- Medios de contacto -->
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Teléfono / WhatsApp</span>
+                <input id="field-telefono" type="text" required value="3804 00-0101 (Demo)" oninput="updatePreview()" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Red social o web (opcional)</span>
+                <input id="field-red" type="text" value="@sabores.ejemplo" oninput="updatePreview()" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Dirección o referencia</span>
+                <input id="field-direccion" type="text" value="Ruta Nacional 40, Km 3992 · San Blas" oninput="updatePreview()" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Estado del registro</span>
+                <select id="field-estado" class="px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                  <option value="Pendiente">Pendiente de revisión</option>
+                  <option value="Habilitado" selected>Habilitado</option>
+                  <option value="Rechazado">Observado / Rechazado</option>
+                </select>
+              </label>
+
+              <!-- Adjuntar fotografías -->
+              <div class="col-span-2 flex flex-col gap-2">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Adjuntar fotografías del emprendimiento</span>
+                <div class="p-gutter-md rounded-md border border-dashed border-light-outline bg-light-surface-container-low flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-2.5">
+                    <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">add_photo_alternate</span>
+                    <div class="flex flex-col">
+                      <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Subir foto o elegir imagen de muestra</span>
+                      <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Formatos JPG o PNG · Se mostrará en la tarjeta pública</span>
+                    </div>
+                  </div>
+                  <label class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-primary hover:bg-light-surface-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">upload_file</span>
+                    <span>Seleccionar archivo</span>
+                    <input id="field-file" type="file" accept="image/*" class="sr-only" onchange="handleLocalPhoto(event)">
+                  </label>
+                </div>
+
+                <!-- Selector rápido de fotos de demostración -->
+                <div class="flex items-center gap-2 pt-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Galería demo:</span>
+                  <button type="button" onclick="selectDemoPhoto(&#39;../../images/emp_gastronomia.jpg&#39;)" class="px-2.5 py-1 rounded bg-light-surface-container border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container-high">Gastronomía</button>
+                  <button type="button" onclick="selectDemoPhoto(&#39;../../images/emp_alojamiento.jpg&#39;)" class="px-2.5 py-1 rounded bg-light-surface-container border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container-high">Alojamiento</button>
+                  <button type="button" onclick="selectDemoPhoto(&#39;../../images/emp_artesanias.jpg&#39;)" class="px-2.5 py-1 rounded bg-light-surface-container border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container-high">Artesanías</button>
+                  <button type="button" onclick="selectDemoPhoto(&#39;../../images/emp_regionales.jpg&#39;)" class="px-2.5 py-1 rounded bg-light-surface-container border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container-high">Regionales</button>
+                  <button type="button" onclick="selectDemoPhoto(&#39;../../images/emp_guia_senderos.jpg&#39;)" class="px-2.5 py-1 rounded bg-light-surface-container border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container-high">Guías</button>
+                </div>
+              </div>
+
+              <div class="col-span-2 flex items-center justify-end gap-gutter-sm pt-2 border-t border-light-outline-variant">
+                <button type="submit" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">save</span>
+                  <span id="submit-label" data-design-text-token="label-lg">Guardar emprendimiento</span>
+                </button>
+              </div>
+            </form>
+          </article>
+
+          <!-- Columna derecha: Vista previa en el portal público + Historial -->
+          <div class="col-span-5 flex flex-col gap-gutter-lg">
+
+            <!-- Vista previa del perfil en el portal turístico público -->
+            <article class="bg-light-surface-container-low rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <div>
+                  <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Vista previa en el portal público</h2>
+                  <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Así lo verán los turistas desde el celular</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">En vivo</span>
+              </div>
+
+              <!-- Tarjeta pública simulada -->
+              <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden shadow-sm">
+                <div class="relative h-44 bg-light-surface-container">
+                  <img id="preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrA5ivsrl1Q88JsA-SpFlbyjr5YAf9EXwTNlvSn9QpDytwipEwvTpkdVXLg1rfWNSzaq8JD72hxi5B0FzrvdZ76ChNQIsttb4p7YF6mJyzd1F80Z0qR31Yqip_ntqPrq6rU3D9v_jAgZW2rJZIQPeUCtvUE1PVdnhjukfwuBfIzgPrL85r-Zva0WC3tq8dMYbKlW9Opxt-r6KKwmdhikFlkgyZcDyuHnexhPXaXNvFWszNbJslnzsr-nPUw" alt="Vista previa del emprendimiento" class="w-full h-full object-cover" data-stitch-original-src="921f30743419f5c7===../../images/emp_gastronomia.jpg">
+                  <span id="preview-categoria" class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm shadow-sm" data-design-text-token="label-sm">
+                    Gastronomía
+                  </span>
+                </div>
+
+                <div class="p-gutter-md flex flex-col gap-2">
+                  <div class="flex items-center gap-1.5 text-light-secondary font-label text-label-sm" data-design-text-token="label-sm">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                    <span id="preview-localidad">San Blas</span>
+                  </div>
+
+                  <h3 id="preview-nombre" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Sabores de los Sauces (Ejemplo)</h3>
+                  <p id="preview-descripcion" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Comidas regionales al horno de barro, empanadas riojanas y dulces caseros elaborados en el valle.</p>
+
+                  <div class="pt-2 border-t border-light-outline-variant flex flex-col gap-1 text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">
+                    <span class="flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">pin_drop</span>
+                      <span id="preview-direccion">Ruta Nacional 40, Km 3992 · San Blas</span>
+                    </span>
+                    <span class="flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">call</span>
+                      <span id="preview-telefono">3804 00-0101 (Demo)</span>
+                      <span id="preview-red" class="text-light-tertiary">· @sabores.ejemplo</span>
+                    </span>
+                  </div>
+
+                  <div class="grid grid-cols-2 gap-2 pt-2">
+                    <span class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chat</span>
+                      <span>WhatsApp</span>
+                    </span>
+                    <span class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-primary font-label text-label-sm" data-design-text-token="label-sm">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">map</span>
+                      <span>Ver en mapa</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Consultar historial de cambios -->
+            <article id="historial-panel" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Historial de registros</h2>
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">history</span>
+              </div>
+
+              <ul id="history-list" class="flex flex-col gap-2.5">
+                <li class="p-2.5 rounded-md bg-light-surface-container-low flex items-start justify-between gap-2">
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Laura Morales aprobó <strong>Sabores de los Sauces (Ejemplo)</strong></span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Revisión municipal completada</span>
+                  </div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant shrink-0" data-design-text-token="mono-sm">22/12 · 10:15</span>
+                </li>
+                <li class="p-2.5 rounded-md bg-light-surface-container-low flex items-start justify-between gap-2">
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Se recibió solicitud de <strong>Posada El Sauce (Ejemplo)</strong></span>
+                    <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Pendiente de revisión</span>
+                  </div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant shrink-0" data-design-text-token="mono-sm">22/12 · 09:40</span>
+                </li>
+                <li class="p-2.5 rounded-md bg-light-surface-container-low flex items-start justify-between gap-2">
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Se actualizó teléfono de <strong>Telar del Valle (Ejemplo)</strong></span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Datos de contacto</span>
+                  </div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant shrink-0" data-design-text-token="mono-sm">21/12 · 17:20</span>
+                </li>
+              </ul>
+            </article>
+
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="921f30743419f5c7===../../images/emp_gastronomia.jpg|||921f30743419f5c7===../../images/emp_gastronomia.jpg|||b250cd1e6749a23d===../../images/emp_alojamiento.jpg|||fb81b12029cd0c7d===../../images/emp_artesanias.jpg|||93af4c12c15935e9===../../images/emp_guia_senderos.jpg|||c8596e4c9674136c===../../images/emp_regionales.jpg|||921f30743419f5c7===../../images/emp_gastronomia.jpg">
+    let currentFilter = 'todos';
+    let currentPhoto = 'https://lh3.googleusercontent.com/aida/ALJJyrA5ivsrl1Q88JsA-SpFlbyjr5YAf9EXwTNlvSn9QpDytwipEwvTpkdVXLg1rfWNSzaq8JD72hxi5B0FzrvdZ76ChNQIsttb4p7YF6mJyzd1F80Z0qR31Yqip_ntqPrq6rU3D9v_jAgZW2rJZIQPeUCtvUE1PVdnhjukfwuBfIzgPrL85r-Zva0WC3tq8dMYbKlW9Opxt-r6KKwmdhikFlkgyZcDyuHnexhPXaXNvFWszNbJslnzsr-nPUw';
+
+    const entrepreneurs = [
+      {
+        id: 1,
+        nombre: 'Sabores de los Sauces (Ejemplo)',
+        titular: 'Responsable de ejemplo A',
+        categoria: 'Gastronomía',
+        localidad: 'San Blas',
+        telefono: '3804 00-0101 (Demo)',
+        red: '@sabores.ejemplo',
+        direccion: 'Ruta Nacional 40, Km 3992 · San Blas',
+        descripcion: 'Comidas regionales al horno de barro, empanadas riojanas y dulces caseros elaborados en el valle.',
+        foto: 'https://lh3.googleusercontent.com/aida/ALJJyrA5ivsrl1Q88JsA-SpFlbyjr5YAf9EXwTNlvSn9QpDytwipEwvTpkdVXLg1rfWNSzaq8JD72hxi5B0FzrvdZ76ChNQIsttb4p7YF6mJyzd1F80Z0qR31Yqip_ntqPrq6rU3D9v_jAgZW2rJZIQPeUCtvUE1PVdnhjukfwuBfIzgPrL85r-Zva0WC3tq8dMYbKlW9Opxt-r6KKwmdhikFlkgyZcDyuHnexhPXaXNvFWszNbJslnzsr-nPUw',
+        estado: 'Habilitado'
+      },
+      {
+        id: 2,
+        nombre: 'Posada El Sauce (Ejemplo)',
+        titular: 'Responsable de ejemplo B',
+        categoria: 'Alojamientos',
+        localidad: 'Andolucas',
+        telefono: '3804 00-0102 (Demo)',
+        red: '@posada.ejemplo',
+        direccion: 'Camino al Balneario s/n · Andolucas',
+        descripcion: 'Cabañas familiares rodeadas de nogales y sauces a pocos metros del río.',
+        foto: 'https://lh3.googleusercontent.com/aida/ALJJyrBpL2zRrrLnHK3KKaUBcuYFJd0W7ksegHOcR5H0puHJOhtNbzfOYonI44oqjp6jqQ-WIddzIP7Zez_283JuholAQJQ4PCoV6ShR1gWyY3xdEwZ5hTblMvdU3a018Q2VmRRP5kqw3cAfdmKFArvvk-pYDeWmQnjmlXPfoDSc5d-8Yr_Lryk2I6FAj74Fdl54z5eMGzrONpONNp4TeeVOY5HixkEDqlpanGs8VokVrH_nrWZN5yw_SREz1jI',
+        estado: 'Pendiente'
+      },
+      {
+        id: 3,
+        nombre: 'Telar del Valle (Ejemplo)',
+        titular: 'Responsable de ejemplo C',
+        categoria: 'Artesanías',
+        localidad: 'Shaqui',
+        telefono: '3804 00-0103 (Demo)',
+        red: '@telar.ejemplo',
+        direccion: 'Calle Principal s/n · Shaqui',
+        descripcion: 'Tejidos artesanales en telar criollo, ponchos y piezas en cerámica regional.',
+        foto: 'https://lh3.googleusercontent.com/aida/ALJJyrCQpNWK5MkSSGGUTFxZi2OVdKegccKqn_IS4gdMA9MsVr6Pu-WGTNBlUwLGF493mjoOnE4voEnV_EW0tQJQVnQj3sqqcE_wHlKGu6GbghszxRsY3WckALGyQohXPtHI4KOB2m9jjuCYhpU4mYr9atBBTBRe2FmNawkMvwAc0D01wpRUn1qgRiblTiHkCXnt51xevMbBKhUq4QRAKMQZ0DDo_wuSZNCmM2tlLQhU-5hjxlh6iWREh9DK4w',
+        estado: 'Habilitado'
+      },
+      {
+        id: 4,
+        nombre: 'Senderos del Velasco (Ejemplo)',
+        titular: 'Responsable de ejemplo D',
+        categoria: 'Guías turísticos',
+        localidad: 'Cuipan',
+        telefono: '3804 00-0104 (Demo)',
+        red: '@senderos.ejemplo',
+        direccion: 'Plaza de Cuipan · Punto de encuentro',
+        descripcion: 'Caminatas guiadas por quebradas, sitios arqueológicos y miradores naturales.',
+        foto: 'https://lh3.googleusercontent.com/aida/ALJJyrAW9d-Di-sr3cTkzGBtZPXEof6G-zckYL8n7MRipp3eW4mOu2Y-MXG8MdhTYNL_jRPQAX5vUzbH6tU4qx_PNV_ql3i7He3siz-Ly3KZfwVwvtIOE-P5UyhyaOHESeyTQkIqSDjzNyQKMblxTpnPGcT6sq5WbcpEumKYX9yT_L6hXUGrfyVRHriUccGllkxxWJ2jEcmg4QEYnQTRgWYSpxCRznuW98eByvkJdOjf5HW6oPN_E0TsUSnshURiZw',
+        estado: 'Pendiente'
+      },
+      {
+        id: 5,
+        nombre: 'Dulces y Aceitunas del Norte (Ejemplo)',
+        titular: 'Responsable de ejemplo E',
+        categoria: 'Productos regionales',
+        localidad: 'Los Robles',
+        telefono: '3804 00-0105 (Demo)',
+        red: '@regionales.ejemplo',
+        direccion: 'Av. Principal 240 · Los Robles',
+        descripcion: 'Aceite de oliva, nueces confitadas, arrope y conservas artesanales de producción local.',
+        foto: 'https://lh3.googleusercontent.com/aida/ALJJyrCGpO36FPciJTDP0QoopeUlxlKGXrOyKLmNPa0AfQsBvE5tTULL_6fne9pQOCeth9p22QvyFGOaEuTBA8mbZ-ffMo-PDpeyIc1bHxQV33IouLCuOfxYq3KDYlkE4oYAoPC1bufGUbGeaL849a1RyN3AVZeWxyqGcXRp_HL0q72qEg6iCHlHaU5ACIybsong8aHM6GnosRI_NiXNs1U4cMZtTSVfzGd_U1mpxi6leKG1KvwkJQ3unuNQ',
+        estado: 'Habilitado'
+      }
+    ];
+
+    function showToast(msg) {
+      const toast = document.getElementById('action-toast');
+      document.getElementById('action-toast-text').textContent = msg;
+      toast.hidden = false;
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => { toast.hidden = true; }, 3500);
+    }
+
+    function addHistory(texto, detalle) {
+      const list = document.getElementById('history-list');
+      const li = document.createElement('li');
+      li.className = 'p-2.5 rounded-md bg-light-surface-container-low flex items-start justify-between gap-2';
+      li.innerHTML = `
+        <div class="flex flex-col gap-0.5">
+          <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">${texto}</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">${detalle}</span>
+        </div>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant shrink-0" data-design-text-token="mono-sm">22/12 · Hoy</span>
+      `;
+      list.prepend(li);
+    }
+
+    function updateKPIs() {
+      const baseTotalOffset = 43; // 43 otros registros históricos + 5 en tabla demo = 48
+      const baseHabilitadosOffset = 41;
+      const pendientes = entrepreneurs.filter(e => e.estado === 'Pendiente').length;
+      const habilitados = baseHabilitadosOffset + entrepreneurs.filter(e => e.estado === 'Habilitado').length;
+      const total = baseTotalOffset + entrepreneurs.length;
+      document.getElementById('kpi-total').textContent = total;
+      document.getElementById('kpi-pendientes').textContent = pendientes;
+      document.getElementById('kpi-habilitados').textContent = habilitados;
+    }
+
+    function statusBadge(estado) {
+      if (estado === 'Habilitado') {
+        return '<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm">Habilitado</span>';
+      }
+      if (estado === 'Pendiente') {
+        return '<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Pendiente</span>';
+      }
+      return '<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">Rechazado</span>';
+    }
+
+    function filterStatus(status) {
+      currentFilter = status;
+      const tabs = { todos: 'tab-todos', Pendiente: 'tab-pendiente', Habilitado: 'tab-habilitado' };
+      Object.entries(tabs).forEach(([key, id]) => {
+        const el = document.getElementById(id);
+        if (key === status) {
+          el.className = 'px-3 py-1.5 rounded font-label text-label-sm bg-light-primary text-light-on-primary';
+        } else {
+          el.className = 'px-3 py-1.5 rounded font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface';
+        }
+      });
+      renderTable();
+    }
+
+    function renderTable() {
+      const q = (document.getElementById('table-search').value || '').toLowerCase().trim();
+      const tbody = document.getElementById('entrepreneurs-tbody');
+      const filtered = entrepreneurs.filter(item => {
+        const matchStatus = currentFilter === 'todos' || item.estado === currentFilter;
+        const matchQuery = !q ||
+          item.nombre.toLowerCase().includes(q) ||
+          item.titular.toLowerCase().includes(q) ||
+          item.categoria.toLowerCase().includes(q) ||
+          item.localidad.toLowerCase().includes(q);
+        return matchStatus && matchQuery;
+      });
+
+      tbody.innerHTML = filtered.map(item => `
+        <tr class="hover:bg-light-surface-container-low/60">
+          <td class="px-gutter-md py-3">
+            <div class="flex items-center gap-2.5">
+              <img src="${item.foto}" alt="" class="w-9 h-9 rounded-md object-cover border border-light-outline-variant shrink-0">
+              <span class="font-medium text-light-on-surface">${item.nombre}</span>
+            </div>
+          </td>
+          <td class="px-gutter-md py-3 text-light-on-surface-variant">${item.titular}</td>
+          <td class="px-gutter-md py-3">${item.categoria}</td>
+          <td class="px-gutter-md py-3">${item.localidad}</td>
+          <td class="px-gutter-md py-3 tabular-nums text-light-on-surface-variant">${item.telefono}</td>
+          <td class="px-gutter-md py-3">${statusBadge(item.estado)}</td>
+          <td class="px-gutter-md py-3">
+            <div class="flex items-center justify-end gap-1.5">
+              ${item.estado === 'Pendiente' ? `
+                <button type="button" onclick="changeStatus(${item.id}, 'Habilitado')" title="Aprobar registro" class="px-2.5 py-1 rounded bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container">Aprobar</button>
+                <button type="button" onclick="changeStatus(${item.id}, 'Rechazado')" title="Rechazar registro" class="px-2.5 py-1 rounded bg-light-error-container text-light-on-error-container font-label text-label-sm">Rechazar</button>
+              ` : ''}
+              <button type="button" onclick="editEntrepreneur(${item.id})" class="px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-sm hover:bg-light-surface-container">Modificar</button>
+              <a href="#historial-panel" onclick="showToast('Mostrando historial de ${item.nombre}')" class="px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-label text-label-sm hover:bg-light-surface-container">Historial</a>
+            </div>
+          </td>
+        </tr>
+      `).join('');
+
+      updateKPIs();
+    }
+
+    function changeStatus(id, newStatus) {
+      const item = entrepreneurs.find(e => e.id === id);
+      if (!item) return;
+      item.estado = newStatus;
+      renderTable();
+      const accion = newStatus === 'Habilitado' ? 'aprobó' : 'observó / rechazó';
+      addHistory(`Laura Morales ${accion} <strong>${item.nombre}</strong>`, `Estado actualizado a ${newStatus}`);
+      showToast(`${item.nombre}: ${newStatus}`);
+    }
+
+    function editEntrepreneur(id) {
+      const item = entrepreneurs.find(e => e.id === id);
+      if (!item) return;
+      document.getElementById('edit-id').value = item.id;
+      document.getElementById('field-nombre').value = item.nombre;
+      document.getElementById('field-titular').value = item.titular;
+      document.getElementById('field-categoria').value = item.categoria;
+      document.getElementById('field-localidad').value = item.localidad;
+      document.getElementById('field-descripcion').value = item.descripcion;
+      document.getElementById('field-telefono').value = item.telefono;
+      document.getElementById('field-red').value = item.red || '';
+      document.getElementById('field-direccion').value = item.direccion;
+      document.getElementById('field-estado').value = item.estado;
+      currentPhoto = item.foto;
+      document.getElementById('form-heading').textContent = 'Modificar emprendedor';
+      document.getElementById('submit-label').textContent = 'Actualizar información';
+      updatePreview();
+      document.getElementById('registro-emprendedor').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function resetForm() {
+      document.getElementById('edit-id').value = '';
+      document.getElementById('entrepreneur-form').reset();
+      currentPhoto = 'https://lh3.googleusercontent.com/aida/ALJJyrA5ivsrl1Q88JsA-SpFlbyjr5YAf9EXwTNlvSn9QpDytwipEwvTpkdVXLg1rfWNSzaq8JD72hxi5B0FzrvdZ76ChNQIsttb4p7YF6mJyzd1F80Z0qR31Yqip_ntqPrq6rU3D9v_jAgZW2rJZIQPeUCtvUE1PVdnhjukfwuBfIzgPrL85r-Zva0WC3tq8dMYbKlW9Opxt-r6KKwmdhikFlkgyZcDyuHnexhPXaXNvFWszNbJslnzsr-nPUw';
+      document.getElementById('form-heading').textContent = 'Registrar nuevo emprendedor';
+      document.getElementById('submit-label').textContent = 'Guardar emprendimiento';
+      updatePreview();
+    }
+
+    function selectDemoPhoto(path) {
+      currentPhoto = path;
+      updatePreview();
+      showToast('Fotografía de muestra seleccionada');
+    }
+
+    function handleLocalPhoto(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        currentPhoto = e.target.result;
+        updatePreview();
+        showToast('Fotografía cargada en la vista previa');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function updatePreview() {
+      document.getElementById('preview-img').src = currentPhoto;
+      document.getElementById('preview-nombre').textContent = document.getElementById('field-nombre').value || 'Nombre del emprendimiento';
+      document.getElementById('preview-categoria').textContent = document.getElementById('field-categoria').value;
+      document.getElementById('preview-localidad').textContent = document.getElementById('field-localidad').value;
+      document.getElementById('preview-descripcion').textContent = document.getElementById('field-descripcion').value || 'Descripción del emprendimiento.';
+      document.getElementById('preview-direccion').textContent = document.getElementById('field-direccion').value || 'Dirección a confirmar';
+      document.getElementById('preview-telefono').textContent = document.getElementById('field-telefono').value || 'Teléfono';
+      const red = document.getElementById('field-red').value.trim();
+      document.getElementById('preview-red').textContent = red ? `· ${red}` : '';
+    }
+
+    document.getElementById('entrepreneur-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const editId = document.getElementById('edit-id').value;
+      const payload = {
+        nombre: document.getElementById('field-nombre').value.trim(),
+        titular: document.getElementById('field-titular').value.trim(),
+        categoria: document.getElementById('field-categoria').value,
+        localidad: document.getElementById('field-localidad').value,
+        descripcion: document.getElementById('field-descripcion').value.trim(),
+        telefono: document.getElementById('field-telefono').value.trim(),
+        red: document.getElementById('field-red').value.trim(),
+        direccion: document.getElementById('field-direccion').value.trim(),
+        estado: document.getElementById('field-estado').value,
+        foto: currentPhoto
+      };
+
+      if (editId) {
+        const idx = entrepreneurs.findIndex(item => item.id === Number(editId));
+        if (idx !== -1) {
+          entrepreneurs[idx] = { ...entrepreneurs[idx], ...payload };
+          addHistory(`Laura Morales actualizó <strong>${payload.nombre}</strong>`, 'Información modificada');
+          showToast('Información del emprendedor actualizada');
+        }
+      } else {
+        entrepreneurs.unshift({ id: Date.now(), ...payload });
+        addHistory(`Laura Morales registró <strong>${payload.nombre}</strong>`, `Estado inicial: ${payload.estado}`);
+        showToast('Nuevo emprendedor registrado (Demo)');
+      }
+
+      renderTable();
+      resetForm();
+    });
+
+    renderTable();
+    updatePreview();
+  </script>
+
+
+</body></html>

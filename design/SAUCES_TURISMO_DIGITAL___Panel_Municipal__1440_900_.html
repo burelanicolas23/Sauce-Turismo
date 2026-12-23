@@ -1,0 +1,626 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Administración — SAUCES TURISMO DIGITAL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2fd4d256fd07d059===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'olive-brand': '#4A6345',
+        'terracotta-brand': '#B85D3B',
+        'river-brand': '#3B6E75',
+        'light-primary': '#334B2F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A6345',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#994626',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1A00',
+        'light-tertiary': '#144C53',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B7ECF3',
+        'light-on-tertiary-container': '#00363C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE1',
+        'light-surface-container-high': '#EFE7DB',
+        'light-surface-container-highest': '#E9E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#DFE4D9',
+        'light-on-surface-variant': '#434840',
+        'light-outline': '#747970',
+        'light-outline-variant': '#C3C8BE',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#B2CEAA',
+        'dark-primary': '#B2CEAA',
+        'dark-on-primary': '#1F361C',
+        'dark-primary-container': '#4A6345',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB59B',
+        'dark-on-secondary': '#5C1A00',
+        'dark-secondary-container': '#7E3113',
+        'dark-on-secondary-container': '#FFEDE8',
+        'dark-tertiary': '#9CCFD7',
+        'dark-on-tertiary': '#00363C',
+        'dark-tertiary-container': '#30646B',
+        'dark-on-tertiary-container': '#CDF8FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#16130C',
+        'dark-on-background': '#E9E2D5',
+        'dark-surface': '#16130C',
+        'dark-surface-dim': '#16130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A22',
+        'dark-surface-container-highest': '#38342C',
+        'dark-on-surface': '#E9E2D5',
+        'dark-surface-variant': '#434840',
+        'dark-on-surface-variant': '#C3C8BE',
+        'dark-outline': '#8D9289',
+        'dark-outline-variant': '#434840',
+        'dark-inverse-surface': '#E9E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#4C6547',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+
+    <!-- BARRA LATERAL IZQUIERDA -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant flex flex-col justify-between">
+      <div>
+        <!-- Identidad Institucional -->
+        <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsiAN3vrEGZbqBHPZhtXMXmx6W-uO8mD1LYEpw3qib7z37zcY5Zx_Kace2RHowdOBXYMJTbVcs3pOV40dU--p2IEy-OZ_53pz3XKNN5bxsK0CHSJfVK2eWuVtrUNmViLyf4A5aoNHO15LQUPzWaeOoXC5N0HJY9cDK_eRiGaFzGERZlyjwXwcrDEOAjU5YOwa9tkFCBwaaRKe47-w_Gn8fzfJXt8epS35MkyC68cNp9BEmdOKLCTEpXrfeV6bQ" alt="Logotipo Sauces Turismo Digital" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="d4db0f86c522afaa===../../images/logo_sauces_turismo.jpg">
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-light-primary leading-tight truncate" data-design-text-token="title-md">SAUCES</span>
+            <span class="font-label text-label-sm text-light-secondary leading-tight truncate" data-design-text-token="label-sm">Gestión Municipal</span>
+          </div>
+        </div>
+
+        <!-- Menú Lateral (10 ítems solicitados) -->
+        <nav aria-label="Menú de administración" class="p-gutter-sm flex flex-col gap-1">
+          <a href="#inicio" class="flex items-center gap-3 px-3 py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span>Inicio</span>
+          </a>
+          <a href="../admin-estadisticas/AdminEstadisticas.html#mapa-atractivos" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">landscape</span>
+            <span>Atractivos turísticos</span>
+          </a>
+          <a href="../admin-galeria/AdminGaleria.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">photo_library</span>
+            <span>Galería de atractivos</span>
+          </a>
+          <a href="../admin-camping-detalle/AdminCampingDetalle.html#registro-visitante" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">groups</span>
+            <span>Visitantes</span>
+          </a>
+          <a href="../admin-campings/AdminCampings.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">camping</span>
+            <span>Campings y balnearios</span>
+          </a>
+          <a href="../admin-emprendedores/AdminEmprendedores.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">storefront</span>
+            <span>Emprendedores</span>
+          </a>
+          <a href="../admin-emprendedores/AdminEmprendedores.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">hotel</span>
+            <span>Alojamientos</span>
+          </a>
+          <a href="../admin-eventos/AdminEventos.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">event</span>
+            <span>Eventos</span>
+          </a>
+          <a href="../admin-reclamos/AdminReclamos.html" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">build</span>
+              <span>Reclamos y mantenimiento</span>
+            </span>
+            <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">5</span>
+          </a>
+          <a href="../admin-estadisticas/AdminEstadisticas.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">bar_chart</span>
+            <span>Estadísticas</span>
+          </a>
+          <a href="../admin-asistente/AdminAsistente.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">smart_toy</span>
+            <span>Asistente virtual</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Acceso rápido al Portal Público -->
+      <div class="p-gutter-md border-t border-light-outline-variant">
+        <a href="../portal-inicio/PortalInicio.html" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change" data-design-text-token="label-sm">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+          <span>Ver portal público</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- ENCABEZADO SUPERIOR -->
+      <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl py-3.5 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div>
+            <h1 class="font-headline text-title-lg text-light-on-surface leading-tight" data-design-text-token="title-lg">Panel de Control — Área de Turismo</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Municipalidad de San Blas de los Sauces, La Rioja</p>
+          </div>
+          <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+            <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Datos de demostración</span>
+          </span>
+        </div>
+
+        <!-- Notificaciones y Usuario -->
+        <div class="flex items-center gap-gutter-md">
+          <div class="relative">
+            <button id="notif-btn" type="button" onclick="toggleNotif()" aria-label="Notificaciones municipales (3 nuevas)" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications</span>
+              <span class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-[20px] h-5 px-1 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm tabular-nums" data-design-text-token="label-sm">3</span>
+            </button>
+
+            <div id="notif-menu" hidden class="absolute right-0 mt-2 w-80 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-lg p-gutter-md z-50">
+              <p class="font-headline text-title-md text-light-on-surface mb-2" data-design-text-token="title-md">Notificaciones (Demo)</p>
+              <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface-variant">
+                <li class="p-2 rounded-md bg-light-surface-container-low">Nueva solicitud de registro de emprendedor en Shaqui.</li>
+                <li class="p-2 rounded-md bg-light-surface-container-low">Reclamo de señalética asignado en Ruta 40.</li>
+                <li class="p-2 rounded-md bg-light-surface-container-low">Recordatorio: actualizar horarios de verano.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm pl-gutter-md border-l border-light-outline-variant">
+            <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md">
+              LM
+            </div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-lg text-light-on-surface leading-tight" data-design-text-token="label-lg">Laura Morales</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant leading-tight" data-design-text-token="label-sm">Oficina de Turismo</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- CONTENIDO DEL PANEL DE INICIO -->
+      <main id="inicio" class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl max-w-[1280px] w-full">
+
+        <!-- Cabecera de acción rápida para empleados -->
+        <div class="flex items-center justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Resumen general de hoy</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Consultá los indicadores principales y realizá cargas rápidas sin pasos complejos.</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center gap-2 px-gutter-md py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-primary hover:bg-light-surface-container font-label text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">download</span>
+              <span data-design-text-token="label-lg">Exportar reporte</span>
+            </button>
+            <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-2 px-gutter-lg py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_add</span>
+              <span data-design-text-token="label-lg">Registrar visitante</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 6 TARJETAS ESTADÍSTICAS -->
+        <section aria-label="Indicadores principales" class="grid grid-cols-3 gap-gutter-md">
+          <!-- 1. Visitantes registrados -->
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Visitantes registrados</span>
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">1.284</span>
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">+14% esta semana (Demo)</span>
+            </div>
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-surface-variant text-light-primary shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">groups</span>
+            </span>
+          </article>
+
+          <!-- 2. Consultas turísticas -->
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Consultas turísticas</span>
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">342</span>
+              <span class="font-label text-label-sm text-light-tertiary" data-design-text-token="label-sm">Oficina y WhatsApp (Demo)</span>
+            </div>
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-tertiary-container text-light-on-tertiary-container shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">forum</span>
+            </span>
+          </article>
+
+          <!-- 3. Emprendedores registrados -->
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Emprendedores registrados</span>
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">48</span>
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Activos en directorio (Demo)</span>
+            </div>
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-surface-variant text-light-primary shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">storefront</span>
+            </span>
+          </article>
+
+          <!-- 4. Campings habilitados -->
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Campings habilitados</span>
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">6</span>
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">100% operativos (Demo)</span>
+            </div>
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-surface-variant text-light-primary shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">camping</span>
+            </span>
+          </article>
+
+          <!-- 5. Eventos próximos -->
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Eventos próximos</span>
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">4</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Próximos 30 días (Demo)</span>
+            </div>
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-tertiary-container text-light-on-tertiary-container shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">event</span>
+            </span>
+          </article>
+
+          <!-- 6. Reclamos pendientes -->
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reclamos pendientes</span>
+              <span class="font-headline text-headline-lg text-light-secondary tabular-nums" data-design-text-token="headline-lg">5</span>
+              <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Requieren atención (Demo)</span>
+            </div>
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-secondary-container text-light-on-secondary-container shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">warning</span>
+            </span>
+          </article>
+        </section>
+
+        <!-- GRÁFICOS (Visitantes por semana, Actividades turísticas, Consultas recibidas) -->
+        <section aria-label="Gráficos estadísticos" class="grid grid-cols-12 gap-gutter-lg">
+          <!-- Visitantes por semana -->
+          <article class="col-span-5 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Visitantes por semana</h3>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Últimos 7 días · Datos de demostración</p>
+              </div>
+              <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Total: 412</span>
+            </div>
+
+            <svg viewBox="0 0 360 170" class="w-full h-44" role="img" aria-label="Gráfico de barras de visitantes por día de la semana">
+              <line x1="20" y1="135" x2="345" y2="135" stroke="#C3C8BE" stroke-width="1"></line>
+              <!-- Lun -->
+              <rect x="30" y="95" width="26" height="40" rx="6" fill="#4A6345"></rect>
+              <text x="43" y="88" text-anchor="middle" font-size="11" fill="#434840" font-family="Instrument Sans">38</text>
+              <text x="43" y="154" text-anchor="middle" font-size="11" fill="#434840" font-family="Instrument Sans">Lun</text>
+              <!-- Mar -->
+              <rect x="75" y="85" width="26" height="50" rx="6" fill="#4A6345"></rect>
+              <text x="88" y="78" text-anchor="middle" font-size="11" fill="#434840" font-family="Instrument Sans">45</text>
+              <text x="88" y="154" text-anchor="middle" font-size="11" fill="#434840" font-family="Instrument Sans">Mar</text>
+              <!-- Mié -->
+              <rect x="120" y="75" width="26" height="60" rx="6" fill="#4A6345"></rect>
+              <text x="133" y="68" text-anchor="middle" font-size="11" fill="#434840" font-family="Instrument Sans">52</text>
+              <text x="133" y="154" text-anchor="middle" font-size="11" fill="#434840" font-family="Instrument Sans">Mié</text>
+              <!-- Jue -->
+              <rect x="165" y="68" width="26" height="67" rx="6" fill="#4A6345"></rect>
+              <text x="178" y="61" text-anchor="middle" font-size="11" fill="#434840" font-family="Instrument Sans">58</text>
+              <text x="178" y="154" text-anchor="middle" font-size="11" fill="#434840" font-family="Instrument Sans">Jue</text>
+              <!-- Vie -->
+              <rect x="210" y="55" width="26" height="80" rx="6" fill="#334B2F"></rect>
+              <text x="223" y="48" text-anchor="middle" font-size="11" fill="#1E1B14" font-family="Instrument Sans">71</text>
+              <text x="223" y="154" text-anchor="middle" font-size="11" fill="#434840" font-family="Instrument Sans">Vie</text>
+              <!-- Sáb -->
+              <rect x="255" y="32" width="26" height="103" rx="6" fill="#994626"></rect>
+              <text x="268" y="25" text-anchor="middle" font-size="11" fill="#994626" font-weight="600" font-family="Instrument Sans">86</text>
+              <text x="268" y="154" text-anchor="middle" font-size="11" fill="#434840" font-family="Instrument Sans">Sáb</text>
+              <!-- Dom -->
+              <rect x="300" y="58" width="26" height="77" rx="6" fill="#994626"></rect>
+              <text x="313" y="51" text-anchor="middle" font-size="11" fill="#994626" font-family="Instrument Sans">62</text>
+              <text x="313" y="154" text-anchor="middle" font-size="11" fill="#434840" font-family="Instrument Sans">Dom</text>
+            </svg>
+          </article>
+
+          <!-- Actividades turísticas -->
+          <article class="col-span-4 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Actividades turísticas</h3>
+              <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Preferencias registradas · Demo</p>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between font-body text-body-md">
+                  <span>Balnearios y ríos</span>
+                  <span class="tabular-nums font-label text-label-sm text-light-primary">42%</span>
+                </div>
+                <div class="h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+                  <div class="h-full w-[42%] rounded-full bg-light-primary"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between font-body text-body-md">
+                  <span>Sitio de Hualco y cultura</span>
+                  <span class="tabular-nums font-label text-label-sm text-light-secondary">26%</span>
+                </div>
+                <div class="h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+                  <div class="h-full w-[26%] rounded-full bg-light-secondary"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between font-body text-body-md">
+                  <span>Senderismo y cascadas</span>
+                  <span class="tabular-nums font-label text-label-sm text-light-tertiary">19%</span>
+                </div>
+                <div class="h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+                  <div class="h-full w-[19%] rounded-full bg-light-tertiary"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between font-body text-body-md">
+                  <span>Gastronomía y ferias</span>
+                  <span class="tabular-nums font-label text-label-sm text-light-on-surface-variant">13%</span>
+                </div>
+                <div class="h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+                  <div class="h-full w-[13%] rounded-full bg-light-outline"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Consultas recibidas -->
+          <article class="col-span-3 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Consultas recibidas</h3>
+              <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Por canal de atención · Demo</p>
+            </div>
+
+            <div class="flex items-center justify-center">
+              <svg viewBox="0 0 120 120" class="w-28 h-28" role="img" aria-label="Distribución de consultas por canal">
+                <circle cx="60" cy="60" r="44" fill="none" stroke="#EFE7DB" stroke-width="14"></circle>
+                <circle cx="60" cy="60" r="44" fill="none" stroke="#334B2F" stroke-width="14" stroke-dasharray="138 276" stroke-dashoffset="0" transform="rotate(-90 60 60)"></circle>
+                <circle cx="60" cy="60" r="44" fill="none" stroke="#994626" stroke-width="14" stroke-dasharray="83 276" stroke-dashoffset="-138" transform="rotate(-90 60 60)"></circle>
+                <circle cx="60" cy="60" r="44" fill="none" stroke="#144C53" stroke-width="14" stroke-dasharray="55 276" stroke-dashoffset="-221" transform="rotate(-90 60 60)"></circle>
+                <text x="60" y="64" text-anchor="middle" font-size="16" font-weight="700" fill="#1E1B14" font-family="Mulish">342</text>
+              </svg>
+            </div>
+
+            <ul class="flex flex-col gap-1.5 font-label text-label-sm">
+              <li class="flex items-center justify-between">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-light-primary"></span>Presencial</span>
+                <span class="tabular-nums">50%</span>
+              </li>
+              <li class="flex items-center justify-between">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-light-secondary"></span>WhatsApp</span>
+                <span class="tabular-nums">30%</span>
+              </li>
+              <li class="flex items-center justify-between">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-light-tertiary"></span>Portal Web</span>
+                <span class="tabular-nums">20%</span>
+              </li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- ACTIVIDAD RECIENTE Y AVISOS IMPORTANTES -->
+        <section class="grid grid-cols-12 gap-gutter-lg">
+          <!-- Actividad reciente -->
+          <article class="col-span-7 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Actividad reciente del equipo</h3>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Acciones realizadas por empleados municipales (Datos de demostración)</p>
+              </div>
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Hoy</span>
+            </div>
+
+            <ul class="flex flex-col divide-y divide-light-outline-variant">
+              <li class="py-3 flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-3">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm shrink-0">MG</span>
+                  <div>
+                    <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md"><strong>María Gómez</strong> actualizó el estado de <strong>Andolucas</strong> a <em>Habilitado</em>.</p>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Atractivos turísticos</span>
+                  </div>
+                </div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant shrink-0" data-design-text-token="mono-sm">10:15 hs</span>
+              </li>
+
+              <li class="py-3 flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-3">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0">CV</span>
+                  <div>
+                    <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md"><strong>Carlos Vega</strong> aprobó el perfil de ejemplo en <strong>Shaqui</strong>.</p>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Emprendedores</span>
+                  </div>
+                </div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant shrink-0" data-design-text-token="mono-sm">09:40 hs</span>
+              </li>
+
+              <li class="py-3 flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-3">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm shrink-0">LM</span>
+                  <div>
+                    <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md"><strong>Laura Morales</strong> publicó la <strong>Feria de Productores</strong> en la agenda.</p>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Eventos</span>
+                  </div>
+                </div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant shrink-0" data-design-text-token="mono-sm">08:55 hs</span>
+              </li>
+
+              <li class="py-3 flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-3">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm shrink-0">JD</span>
+                  <div>
+                    <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md"><strong>Jorge Díaz</strong> marcó como resuelto el mantenimiento de cartelería en Ruta 40.</p>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reclamos y mantenimiento</span>
+                  </div>
+                </div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant shrink-0" data-design-text-token="mono-sm">Ayer</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Panel de avisos importantes -->
+          <article class="col-span-5 bg-light-surface-container-low rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Avisos importantes</h3>
+                <span class="material-symbols-outlined text-[22px] text-light-secondary" aria-hidden="true">campaign</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-3.5 flex items-start gap-3">
+                  <span class="material-symbols-outlined text-[20px] text-light-secondary shrink-0 mt-0.5" aria-hidden="true">schedule</span>
+                  <div>
+                    <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Actualizar horarios y tarifas de verano</p>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Cargar los valores confirmados para Andolucas y La Olla antes del inicio de temporada (Demo).</p>
+                  </div>
+                </div>
+
+                <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-3.5 flex items-start gap-3">
+                  <span class="material-symbols-outlined text-[20px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">accessible</span>
+                  <div>
+                    <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Relevamiento de accesibilidad</p>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Confirmar rampas y accesos en balnearios municipales para publicarlos en el portal (Demo).</p>
+                  </div>
+                </div>
+
+                <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-3.5 flex items-start gap-3">
+                  <span class="material-symbols-outlined text-[20px] text-light-tertiary shrink-0 mt-0.5" aria-hidden="true">water</span>
+                  <div>
+                    <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Parte diario de caudal</p>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Verificar el estado de ríos y quebradas cada mañana en caso de lluvias serranas (Demo).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 px-gutter-lg py-3 rounded-md bg-light-secondary text-light-on-secondary hover:opacity-90 font-label text-label-lg transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_note</span>
+              <span data-design-text-token="label-lg">Publicar nuevo aviso</span>
+            </button>
+          </article>
+        </section>
+
+      </main>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleNotif() {
+      var menu = document.getElementById('notif-menu');
+      if (menu) {
+        if (menu.hasAttribute('hidden')) menu.removeAttribute('hidden');
+        else menu.setAttribute('hidden', '');
+      }
+    }
+  </script>
+
+
+</body></html>

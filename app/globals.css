@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Brand & Semantic Palette from Sauces Turismo Digital Design System */
+  --color-olive-brand: #4A6345;
+  --color-terracotta-brand: #B85D3B;
+  --color-river-brand: #3B6E75;
+
+  --color-primary: #334B2F;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #4A6345;
+  --color-on-primary-container: #FFFFFF;
+
+  --color-secondary: #994626;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #FFDBCF;
+  --color-on-secondary-container: #5C1A00;
+
+  --color-tertiary: #144C53;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #B7ECF3;
+  --color-on-tertiary-container: #00363C;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-background: #FFF8F0;
+  --color-on-background: #1E1B14;
+  --color-surface: #FFF8F0;
+  --color-surface-dim: #E0D9CD;
+  --color-surface-bright: #FFF8F0;
+  --color-surface-lowest: #FFFFFF;
+  --color-surface-low: #FAF3E6;
+  --color-surface-container: #F4EDE1;
+  --color-surface-high: #EFE7DB;
+  --color-surface-highest: #E9E2D5;
+  --color-surface-variant: #DFE4D9;
+  --color-on-surface: #1E1B14;
+  --color-on-surface-variant: #434840;
+  --color-outline: #747970;
+  --color-outline-variant: #C3C8BE;
+  --color-inverse-surface: #333028;
+  --color-inverse-on-surface: #F7F0E3;
+
+  /* Typography */
+  --font-display: var(--font-mulish), "Mulish", sans-serif;
+  --font-headline: var(--font-mulish), "Mulish", sans-serif;
+  --font-body: var(--font-instrument-sans), "Instrument Sans", sans-serif;
+  --font-mono: var(--font-source-code-pro), "Source Code Pro", monospace;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-DEFAULT: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFF8F0;
+    color: #1E1B14;
+  }
+
+  body {
+    font-family: var(--font-instrument-sans), "Instrument Sans", sans-serif;
+    background-color: #FFF8F0;
+    color: #1E1B14;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-mulish), "Mulish", sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
