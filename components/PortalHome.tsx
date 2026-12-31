@@ -14,11 +14,13 @@ import {
   Clock,
   MapPin,
   MessageCircle,
+  Calendar,
 } from 'lucide-react';
 import { motion } from 'motion/react';
 import { PublicHeader } from './PublicHeader';
 import { PublicFooter } from './PublicFooter';
 import { Route40Map } from './Route40Map';
+import { VisitorJourney } from './VisitorJourney';
 import { useSauces } from './SaucesProvider';
 import { IMAGES } from '@/lib/data';
 
@@ -66,8 +68,8 @@ const SERVICE_CARDS = [
   {
     title: 'Informes turísticos',
     description: 'Oficinas municipales de atención, mapas y asistencia virtual.',
-    meta: 'Consultar a Sauces te guía',
-    href: '/asistente',
+    meta: 'Sauces te guía (Próximamente)',
+    href: '#',
     icon: Info,
     tone: 'bg-surface-variant text-primary',
   },
@@ -83,7 +85,7 @@ export function PortalHome() {
       <main className="flex-1">
         {/* HERO SECTION */}
         <section id="inicio" className="relative overflow-hidden bg-inverse-surface">
-          <div className="relative min-h-[500px] md:min-h-[580px] flex items-end">
+          <div className="relative min-h-[650px] flex items-end">
             <img
               src={IMAGES.hero}
               alt="Paisaje panorámico de ríos, sauces y montañas en San Blas de los Sauces, La Rioja"
@@ -92,23 +94,23 @@ export function PortalHome() {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#1E1B14]/90 via-[#1E1B14]/45 to-[#1E1B14]/15" />
 
-            <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-14 md:py-20">
+            <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-16 md:py-24">
               <motion.div
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-                className="max-w-2xl space-y-5"
+                className="max-w-2xl space-y-6"
               >
                 <p className="text-xs sm:text-sm font-medium text-[#EFE7DB] tracking-wide">
-                  Portal Oficial · Municipalidad de San Blas de los Sauces, La Rioja
+                  SAN BLAS DE LOS SAUCES · LA RIOJA · ARGENTINA
                 </p>
 
-                <h1 className="font-headline text-4xl sm:text-5xl font-bold text-white leading-[1.1] tracking-tight text-balance">
-                  Descubrí San Blas de los Sauces
+                <h1 className="font-headline text-4xl sm:text-6xl font-bold text-white leading-[1.08] tracking-tight text-balance">
+                  Un valle para descubrir sin apuro.
                 </h1>
 
                 <p className="text-base sm:text-lg text-[#F7F0E3] max-w-xl leading-relaxed">
-                  Naturaleza, cultura y experiencias que te esperan sobre la mítica Ruta Nacional 40.
+                  Naturaleza, historia y experiencias auténticas en el corazón de La Rioja.
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
@@ -117,14 +119,14 @@ export function PortalHome() {
                     className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-md bg-primary text-on-primary text-sm font-semibold hover:bg-primary-container transition-colors"
                   >
                     <Compass className="w-4 h-4" />
-                    <span>Explorar destinos</span>
+                    <span>Explorar experiencias</span>
                   </a>
                   <a
-                    href="#mapa"
+                    href="#atractivos"
                     className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-md bg-surface-lowest text-primary text-sm font-semibold hover:bg-surface-container transition-colors"
                   >
-                    <Navigation className="w-4 h-4" />
-                    <span>Cómo llegar</span>
+                    <Calendar className="w-4 h-4" />
+                    <span>Planificar mi visita</span>
                   </a>
                 </div>
               </motion.div>
@@ -132,55 +134,9 @@ export function PortalHome() {
           </div>
         </section>
 
-        {/* ATRACTIVOS TURÍSTICOS */}
+        {/* VISITOR JOURNEY & SMART PLANNER SECTION */}
         <section id="atractivos" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20">
-          <div className="space-y-2 mb-10 max-w-2xl">
-            <p className="text-xs font-semibold text-secondary">Imperdibles del departamento</p>
-            <h2 className="font-headline text-3xl font-bold text-on-surface tracking-tight">
-              Atractivos turísticos
-            </h2>
-            <p className="text-base text-on-surface-variant leading-relaxed">
-              Recorré quebradas de agua cristalina, patrimonio arqueológico diaguita y paisajes únicos sobre la Ruta Nacional 40.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
-            {state.attractions.map((attr) => (
-              <article
-                key={attr.slug}
-                className="h-full rounded-lg border border-outline-variant bg-surface-lowest overflow-hidden flex flex-col justify-between transition-colors hover:border-primary/60"
-              >
-                <div>
-                  <div className="aspect-video w-full overflow-hidden bg-surface-container">
-                    <img
-                      src={attr.heroImage}
-                      alt={attr.name}
-                      className="w-full h-full object-cover transition-transform duration-300 hover:scale-[1.03]"
-                      referrerPolicy="no-referrer"
-                    />
-                  </div>
-                  <div className="p-6 space-y-2.5">
-                    <div className="flex items-center gap-2 text-xs text-on-surface-variant">
-                      <span className="font-semibold text-secondary">{attr.category}</span>
-                      <span aria-hidden="true">·</span>
-                      <span className="text-primary font-medium">{attr.status}</span>
-                    </div>
-                    <h3 className="font-headline text-xl font-bold text-on-surface">{attr.name}</h3>
-                    <p className="text-sm text-on-surface-variant leading-relaxed">{attr.summary}</p>
-                  </div>
-                </div>
-                <div className="px-6 pb-6">
-                  <Link
-                    href={`/atractivos/${attr.slug}`}
-                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-md bg-primary text-on-primary text-sm font-semibold hover:bg-primary-container transition-colors"
-                  >
-                    <span>Conocer lugar</span>
-                    <ArrowRight className="w-4 h-4" />
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </div>
+          <VisitorJourney />
         </section>
 
         {/* SERVICIOS TURÍSTICOS */}
@@ -283,13 +239,14 @@ export function PortalHome() {
                   Seleccioná un punto en el mapa esquemático para ver distancia, coordenadas y acceder a la ficha oficial.
                 </p>
               </div>
-              <Link
-                href="/asistente"
-                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md bg-secondary text-on-secondary text-sm font-semibold hover:opacity-90 transition-opacity whitespace-nowrap shrink-0"
+              <button
+                type="button"
+                onClick={() => alert('El asistente «Sauces te guía» estará disponible próximamente.')}
+                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md bg-secondary/70 text-on-secondary text-sm font-semibold cursor-pointer hover:opacity-90 transition-opacity whitespace-nowrap shrink-0"
               >
                 <MessageCircle className="w-4 h-4" />
-                <span>Preguntale a Sauces te guía</span>
-              </Link>
+                <span>Sauces te guía (Próximamente)</span>
+              </button>
             </div>
 
             <Route40Map attractions={state.attractions} />

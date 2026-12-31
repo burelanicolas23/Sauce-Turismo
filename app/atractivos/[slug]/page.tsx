@@ -328,13 +328,14 @@ export default function AttractionDetailPage({
                   <span>Ruta Nacional 40 · Oficina Municipal</span>
                 </div>
               </div>
-              <Link
-                href="/asistente"
-                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-secondary text-on-secondary text-sm font-semibold hover:opacity-90 transition-opacity"
+              <button
+                type="button"
+                onClick={() => alert('El asistente «Sauces te guía» estará disponible próximamente.')}
+                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-secondary/70 text-on-secondary text-sm font-semibold cursor-pointer hover:opacity-90 transition-opacity"
               >
                 <MessageCircle className="w-4 h-4" />
-                <span>Consultar a Sauces te guía</span>
-              </Link>
+                <span>Sauces te guía (Próximamente)</span>
+              </button>
             </div>
           </aside>
         </div>
